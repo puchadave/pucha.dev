@@ -1,9 +1,8 @@
-# Werbevideos
+# Videoarchiv PUCHA|DEV
 
-Lege die beiden Werbevideos in diesem Ordner ab.
+## Struktur
 
-Empfohlene Dateinamen:
-- `pucha-dev-werbevideo-1.mp4`
-- `pucha-dev-werbevideo-2.mp4`
+- `cyberangriff-hagen/`: Sprachfassungen des Cybernews-Beitrags zum Vorfall in Hagen.
+- Weitere allgemeine Image- und Informationsvideos bleiben direkt in diesem Ordner.
 
-Bevorzugtes Format: MP4 (H.264/AAC). Anschließend können die Videos in der GitHub Page eingebunden werden.
+Die redaktionelle Darstellung und Sprachumschaltung liegen unter `/hack-journal/cyberangriff-hagen/`.

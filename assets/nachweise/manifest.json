@@ -3,8 +3,8 @@
   "updated_at": "2026-12-29",
   "status": "awaiting_original_files",
   "published_originals": 0,
-  "source_note": "Katalog aus einer in der ChatGPT-Dateibibliothek lesbaren PDF-Fassung erstellt. Die lokale Quelle /home/puchadav/Dokumente/Uni2 war nicht in der Bearbeitungsumgebung eingebunden.",
-  "records_note": "Die folgenden Katalogeinträge sind redaktionell ausgelesene Dokumentdaten, keine Originaldateien. uploaded=false bedeutet: Original-PDF noch nicht in GitHub gespeichert.",
+  "source_note": "Katalog aus einer in der ChatGPT-Dateibibliothek lesbaren PDF-Fassung erstellt. Der ursprüngliche lokale Dateiordner war in der Bearbeitungsumgebung nicht eingebunden.",
+  "records_note": "Die Einträge sind redaktionell ausgelesene Dokumentdaten, keine Originaldateien. uploaded=false bedeutet: Original-PDF noch nicht in GitHub gespeichert. Mehrere Schlussseiten der PDF-Sammlung waren textlich nicht zuverlässig lesbar und wurden nicht als Nachweise behauptet.",
   "categories": [
     {
       "id": "informationssicherheit",
@@ -30,6 +30,11 @@
       "id": "technologien",
       "label": "Technologien",
       "path": "assets/nachweise/technologien/"
+    },
+    {
+      "id": "weitere-weiterbildung",
+      "label": "Weitere Teilnahmebestätigungen",
+      "path": "assets/nachweise/weitere-weiterbildung/"
     }
   ],
   "records": [
@@ -185,6 +190,18 @@
       "issuer": "OPEN vhb",
       "date": "2024-08-17",
       "date_label": "Download der Bescheinigung",
+      "uploaded": false
+    },
+    {
+      "id": "support-001",
+      "category": "weitere-weiterbildung",
+      "title": "Psychische Erste Hilfe",
+      "issuer": "Johanniter Digitale Akademie · Johanniter-Unfall-Hilfe e. V.",
+      "date": "2026-06-13",
+      "date_label": "Kursdatum",
+      "workload": 1,
+      "workload_unit": "Unterrichtseinheit",
+      "document_type": "Teilnahmebestätigung",
       "uploaded": false
     }
   ]

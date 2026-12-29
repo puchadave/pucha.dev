@@ -4,7 +4,7 @@
   "status": "awaiting_original_files",
   "published_originals": 0,
   "source_note": "Katalog aus einer in der ChatGPT-Dateibibliothek lesbaren PDF-Fassung erstellt. Der ursprüngliche lokale Dateiordner war in der Bearbeitungsumgebung nicht eingebunden.",
-  "records_note": "Die records enthalten sowohl die 17 aus der PDF-Sammlung eindeutig auslesbaren Kurse/Teilnahmebestätigungen als auch drei separate ISO-bezogene persönliche Nachweise. uploaded=false bedeutet: Original-PDF noch nicht in GitHub gespeichert.",
+  "records_note": "Die records enthalten sowohl die 17 aus der PDF-Sammlung eindeutig auslesbaren Kurse/Teilnahmebestätigungen als auch drei separate ISO-bezogene persönliche Nachweise. uploaded=false bedeutet: Original-PDF noch nicht in GitHub gespeichert. Die drei ISO-bezogenen persönlichen Nachweise sind separat katalogisiert; die Original-PDFs sind noch nicht in GitHub gespeichert.",
   "categories": [
     {
       "id": "informationssicherheit",

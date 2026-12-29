@@ -117,10 +117,12 @@ def shorten(value: str, limit: int) -> str:
         cut = limit - 1
     return value[:cut].rstrip(" ,;:–-") + "…"
 
-def optimized_title(existing: str, heading: str) -> str:
+def optimized_title(existing: str, heading: str, path: Path) -> str:
     title = plain_text(existing)
     if not title:
         title = heading or "Systemarchitektur und Informationssicherheit"
+    if path == ROOT / "profil.html" and "Systemarchitekt" in title:
+        return "David Puchalla – Systemarchitekt & BCM | PUCHA|DEV"
     if len(title) <= 65:
         return title
     # Keep the page's main query phrase; replace long generic suffixes with the brand.
@@ -220,7 +222,7 @@ def normalize_page(path: Path) -> tuple[str, bool, dict]:
     desc = meta_content(find_meta(content, "name", "description"))
 
     if indexable:
-        title = optimized_title(existing_title, heading)
+        title = optimized_title(existing_title, heading, path)
         if not desc:
             desc = read_intro(content) or heading or "Systemarchitektur, Informationssicherheit, Notfallvorsorge und OSINT für Unternehmen."
         desc = shorten(plain_text(desc), 160)

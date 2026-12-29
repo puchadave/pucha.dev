@@ -1,6 +1,8 @@
 {
-  "generated_at": "2026-12-29T03:13:49.732628+00:00",
-  "source": "/home/puchadav/Dokumente/Uni2",
-  "count": 0,
+  "schema_version": 1,
+  "updated_at": "2026-12-29",
+  "status": "awaiting_original_files",
+  "published_originals": 0,
+  "note": "The original qualification PDFs have not yet been added to this repository. No reconstructed or altered files are presented as originals.",
   "items": []
 }

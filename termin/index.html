@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0a0a0d">
-<title>Termin anfragen | PUCHA|DEV</title>
-<meta name="description" content="Beratungstermin mit PUCHA|DEV anfragen: Systemarchitektur, Informationssicherheit, BCM und OSINT.">
+<title>Termin buchen | PUCHA|DEV</title>
+<meta name="description" content="Beratungstermin mit PUCHA|DEV direkt über Google Kalender buchen oder eine individuelle Anfrage senden.">
 <link rel="canonical" href="https://pucha.dev/termin/">
 <meta property="og:site_name" content="PUCHA|DEV">
-<meta property="og:title" content="Termin anfragen | PUCHA|DEV">
-<meta property="og:description" content="Ein strukturiertes Erstgespräch zu Systemarchitektur, Informationssicherheit, BCM und OSINT anfragen.">
+<meta property="og:title" content="Termin buchen | PUCHA|DEV">
+<meta property="og:description" content="Beratungstermin für Systemarchitektur, Informationssicherheit, BCM und OSINT buchen.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pucha.dev/termin/">
 <style>
@@ -21,11 +21,11 @@ nav{min-height:70px;display:flex;align-items:center;justify-content:space-betwee
 .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.button{display:inline-flex;align-items:center;justify-content:center;padding:11px 17px;border:1px solid var(--red);border-radius:5px;background:var(--red);color:#fff;text-decoration:none;font-weight:850}.button.secondary{background:transparent;border-color:#555560}
 main section{padding:52px 0}.alt{background:#0e0e13;border-block:1px solid var(--line)}.section-head{max-width:780px;margin-bottom:26px}h2{font-size:clamp(1.7rem,4vw,2.5rem);line-height:1.12;letter-spacing:-.035em;margin:8px 0 12px}h3{margin:7px 0 9px;font-size:1.12rem}.muted{color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:8px}.card p{color:var(--muted);margin:0}.tag{font-size:.72rem;font-weight:900;letter-spacing:.12em;text-transform:uppercase}
-.panel{padding:25px;background:linear-gradient(140deg,#17171e,#101016);border:1px solid var(--line);border-radius:9px}.notice{padding:15px 17px;border-left:3px solid var(--red);background:#19151a;color:#d7d7de;border-radius:4px;margin:18px 0}
+.panel{padding:25px;background:linear-gradient(140deg,#17171e,#101016);border:1px solid var(--line);border-radius:9px}.notice{padding:15px 17px;border-left:3px solid var(--red);background:#19151a;color:#d7d7de;border-radius:4px;margin:18px 0}.booking{display:flex;align-items:center;justify-content:space-between;gap:22px;flex-wrap:wrap;padding:24px;background:var(--panel);border:1px solid var(--red);border-radius:8px}.booking p{margin:5px 0 0;color:var(--muted)}
 form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:18px}label{display:block;font-weight:750;font-size:.9rem;margin-bottom:6px}input,select,textarea{width:100%;padding:12px 13px;border:1px solid #484852;border-radius:5px;background:#0d0d12;color:var(--text);font:inherit}input:focus,select:focus,textarea:focus{outline:2px solid rgba(255,27,45,.45);border-color:var(--red)}textarea{min-height:120px;resize:vertical}.full{grid-column:1/-1}.check{display:flex;gap:10px;align-items:flex-start;font-weight:500;color:var(--muted)}.check input{width:auto;margin-top:6px}.submit{cursor:pointer;border:0;width:100%;font:inherit}.fine{font-size:.84rem;color:var(--muted)}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}.step{padding:18px;border-top:2px solid var(--red);background:var(--panel)}.step strong{display:block;margin:5px 0}
 footer{padding:25px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}.foot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
-@media(max-width:720px){nav{padding:13px 0;align-items:flex-start;flex-direction:column}.navlinks{gap:12px}.hero{padding:55px 0 45px}.grid,.steps,form{grid-template-columns:1fr}.full{grid-column:auto}.panel{padding:18px}}
+@media(max-width:720px){nav{padding:13px 0;align-items:flex-start;flex-direction:column}.navlinks{gap:12px}.hero{padding:55px 0 45px}.grid,.steps,form{grid-template-columns:1fr}.full{grid-column:auto}.panel{padding:18px}.booking{align-items:flex-start;flex-direction:column}}
 </style>
 </head>
 <body>
@@ -37,12 +37,18 @@ footer{padding:25px 0 40px;border-top:1px solid var(--line);color:var(--muted);f
 <section class="hero"><div class="wrap">
 <div class="eyebrow">PUCHA|DEV · Appointment Desk</div>
 <h1>Ein Gespräch.<br><em>Ein klarer nächster Schritt.</em></h1>
-<p class="lead"><strong>Beratungstermin mit David Puchalla anfragen.</strong><br>Ob Systemarchitektur, Informationssicherheit, Notfallvorsorge oder OSINT: Beschreibe kurz dein Vorhaben. Die Anfrage wird per E-Mail über dein eigenes Mailprogramm übermittelt. Ein Termin gilt erst nach individueller Bestätigung als vereinbart.</p>
-<div class="actions"><a class="button" href="#anfrage">Termin anfragen</a><a class="button secondary" href="/">Zur PUCHA|DEV-Startseite</a></div>
+<p class="lead"><strong>Beratungstermin mit David Puchalla buchen.</strong><br>Wähle direkt einen verfügbaren Termin im Google-Kalender. Alternativ kannst du eine individuelle Anfrage senden, wenn du vorab Umfang oder Beratungsbedarf abstimmen möchtest.</p>
+<div class="actions"><a class="button" href="https://calendar.app.google/Y5aqgFE4J6o3MMP37" target="_blank" rel="noopener noreferrer">Direkt Termin buchen ↗</a><a class="button secondary" href="#anfrage">Individuelle Anfrage</a></div>
 </div></section>
 
 <section><div class="wrap">
-<div class="section-head"><div class="eyebrow">Beratungsfelder</div><h2>Worum soll es gehen?</h2><p class="muted">Wähle den passenden Schwerpunkt. Umfang und Gesprächsdauer werden anschließend abgestimmt.</p></div>
+<div class="section-head"><div class="eyebrow">Direktbuchung</div><h2>Verfügbare Zeiten im Kalender</h2><p class="muted">Die Buchung und Auswahl freier Zeitfenster erfolgen über Google Kalender. Nach erfolgreicher Buchung wird der Termin entsprechend den Einstellungen des Buchungskalenders verwaltet.</p></div>
+<div class="booking"><div><div class="tag">GOOGLE CALENDAR · LIVE BOOKING</div><h3>Freien Gesprächstermin auswählen</h3><p>Öffne die persönliche Buchungsseite und wähle einen verfügbaren Slot.</p></div><a class="button" href="https://calendar.app.google/Y5aqgFE4J6o3MMP37" target="_blank" rel="noopener noreferrer">Buchungsseite öffnen ↗</a></div>
+<div class="notice"><strong>Mobile Erinnerungen:</strong> Für Terminbenachrichtigungen die Google-Kalender-App auf dem Smartphone verwenden und dort die Benachrichtigungen für Termine aktivieren. Die Erinnerungen richten sich nach den Kalender- und Geräteeinstellungen.</div>
+</div></section>
+
+<section class="alt"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Beratungsfelder</div><h2>Worum soll es gehen?</h2><p class="muted">Wähle den passenden Schwerpunkt. Umfang und Gesprächsdauer werden bei Bedarf vorab abgestimmt.</p></div>
 <div class="grid">
 <article class="card"><div class="tag">01 · ARCHITECTURE</div><h3>IT-Beratung &amp; Systemarchitektur</h3><p>Infrastruktur, Netzwerke, Virtualisierung, Container, Automatisierung und lokale KI.</p></article>
 <article class="card"><div class="tag">02 · SECURITY</div><h3>Informationssicherheit</h3><p>Risikoübersicht, Sicherheitsorganisation, Schutzmaßnahmen und ISO-/BSI-orientierte Grundlagen.</p></article>
@@ -51,10 +57,10 @@ footer{padding:25px 0 40px;border-top:1px solid var(--line);color:var(--muted);f
 </div>
 </div></section>
 
-<section class="alt" id="anfrage"><div class="wrap">
-<div class="section-head"><div class="eyebrow">Anfrageformular</div><h2>Deine Terminanfrage</h2><p class="muted">Die Angaben werden nicht in dieser Website gespeichert. Beim Absenden öffnet sich dein E-Mail-Programm mit einer vorbereiteten Nachricht.</p></div>
+<section id="anfrage"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Alternative Kontaktaufnahme</div><h2>Individuelle Terminanfrage</h2><p class="muted">Wenn du vor der Buchung Fragen zum Umfang oder zum passenden Beratungsformat hast, kannst du eine Anfrage per E-Mail vorbereiten.</p></div>
 <div class="panel">
-<div class="notice"><strong>Transparenter Betriebsstatus:</strong> Die öffentliche Anfragefunktion ist aktiv. Die automatische Live-Terminvergabe über Google Kalender wird nach Einrichtung des persönlichen Google-Buchungslinks aktiviert. Bis dahin wird jeder Termin individuell abgestimmt.</div>
+<div class="notice">Die Angaben werden nicht in dieser Website gespeichert. Beim Absenden öffnet sich dein E-Mail-Programm. Die Nachricht wird erst versendet, wenn du sie dort selbst abschickst.</div>
 <form id="booking-form">
 <div><label for="name">Name *</label><input id="name" name="name" autocomplete="name" required maxlength="120"></div>
 <div><label for="email">E-Mail-Adresse *</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="180"></div>
@@ -64,17 +70,17 @@ footer{padding:25px 0 40px;border-top:1px solid var(--line);color:var(--muted);f
 <div><label for="time">Bevorzugte Uhrzeit</label><select id="time" name="time"><option>Flexibel</option><option>Vormittags</option><option>Mittags</option><option>Nachmittags</option></select></div>
 <div class="full"><label for="message">Worum geht es? *</label><textarea id="message" name="message" required maxlength="3000" placeholder="Beschreibe kurz den geschäftlichen Kontext und deine Fragestellung. Bitte keine Passwörter, Zugangsdaten oder besonders sensiblen Daten übermitteln."></textarea></div>
 <div class="full"><label class="check"><input id="privacy" type="checkbox" required><span>Ich habe die <a href="/datenschutz.html" target="_blank" rel="noopener">Datenschutzhinweise</a> gelesen und möchte die Anfrage per E-Mail übermitteln. *</span></label></div>
-<div class="full"><button class="button submit" type="submit">Terminanfrage per E-Mail vorbereiten</button><p class="fine">* Pflichtfelder. Beim Klick wird dein E-Mail-Programm geöffnet. Die Nachricht wird erst versendet, wenn du sie dort selbst abschickst.</p></div>
+<div class="full"><button class="button submit" type="submit">Anfrage per E-Mail vorbereiten</button><p class="fine">* Pflichtfelder. Beim Klick wird dein E-Mail-Programm geöffnet. Die Nachricht wird erst versendet, wenn du sie dort selbst abschickst.</p></div>
 </form>
 </div>
 </div></section>
 
-<section><div class="wrap">
-<div class="section-head"><div class="eyebrow">Ablauf</div><h2>Was passiert nach deiner Anfrage?</h2></div>
+<section class="alt"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Ablauf</div><h2>Nach der Buchung</h2></div>
 <div class="steps">
-<div class="step"><span class="tag">01 · REQUEST</span><strong>Anfrage senden</strong><span class="muted">Dein E-Mail-Programm öffnet eine vorbereitete Nachricht.</span></div>
-<div class="step"><span class="tag">02 · REVIEW</span><strong>Abstimmung</strong><span class="muted">Thema, Rahmen und ein passender Gesprächstermin werden abgestimmt.</span></div>
-<div class="step"><span class="tag">03 · CONFIRM</span><strong>Bestätigung</strong><span class="muted">Nach Bestätigung wird der Termin in den Kalender übernommen und kann dort mit mobilen Erinnerungen versehen werden.</span></div>
+<div class="step"><span class="tag">01 · SELECT</span><strong>Termin auswählen</strong><span class="muted">Wähle auf der Google-Buchungsseite einen verfügbaren Zeitpunkt.</span></div>
+<div class="step"><span class="tag">02 · CONFIRM</span><strong>Buchung bestätigen</strong><span class="muted">Folge den Schritten auf der Buchungsseite. Die Bestätigung erfolgt über Google Kalender.</span></div>
+<div class="step"><span class="tag">03 · REMIND</span><strong>Erinnerung erhalten</strong><span class="muted">Kalender- und Gerätebenachrichtigungen informieren dich entsprechend deinen Einstellungen.</span></div>
 </div>
 </div></section>
 </main>
@@ -88,26 +94,20 @@ footer{padding:25px 0 40px;border-top:1px solid var(--line);color:var(--muted);f
     const value=id=>document.getElementById(id).value.trim();
     const subject='PUCHA|DEV – Terminanfrage: '+value('service');
     const body=[
-      'Terminanfrage über pucha.dev/termin/',
-      '',
-      'Name: '+value('name'),
-      'E-Mail: '+value('email'),
+      'Terminanfrage über pucha.dev/termin/','',
+      'Name: '+value('name'),'E-Mail: '+value('email'),
       'Beratungsschwerpunkt: '+value('service'),
       'Gesprächsformat: '+value('format'),
       'Bevorzugtes Datum: '+(value('date')||'Keine Angabe'),
-      'Bevorzugte Uhrzeit: '+value('time'),
-      '',
-      'Anliegen:',
-      value('message'),
-      '',
+      'Bevorzugte Uhrzeit: '+value('time'),'',
+      'Anliegen:',value('message'),'',
       'Datenschutzhinweis wurde bestätigt.'
     ].join('\n');
     window.location.href='mailto:David.puchalla@web.de?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
   });
   const date=document.getElementById('date');
   const today=new Date();
-  const localToday=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
-  date.min=localToday;
+  date.min=new Date(today.getTime()-today.getTimezoneOffset()*60000).toISOString().slice(0,10);
 })();
 </script>
 </body>

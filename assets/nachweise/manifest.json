@@ -4,7 +4,7 @@
   "status": "awaiting_original_files",
   "published_originals": 0,
   "source_note": "Katalog aus einer in der ChatGPT-Dateibibliothek lesbaren PDF-Fassung erstellt. Der ursprüngliche lokale Dateiordner war in der Bearbeitungsumgebung nicht eingebunden.",
-  "records_note": "Die records enthalten sowohl die 17 aus der PDF-Sammlung eindeutig auslesbaren Kurse/Teilnahmebestätigungen als auch drei separate ISO-bezogene persönliche Nachweise. uploaded=false bedeutet: Original-PDF noch nicht in GitHub gespeichert. Die drei ISO-bezogenen persönlichen Nachweise sind separat katalogisiert; die Original-PDFs sind noch nicht in GitHub gespeichert.",
+  "records_note": "Die records enthalten sowohl die 17 aus der PDF-Sammlung eindeutig auslesbaren Kurse/Teilnahmebestätigungen als auch drei separate ISO-bezogene persönliche Nachweise. uploaded=false bedeutet: Original-PDF noch nicht in GitHub gespeichert. Die drei ISO-bezogenen persönlichen Nachweise sind separat katalogisiert; die Original-PDFs sind noch nicht in GitHub gespeichert. IBM SkillsBuild Credly profile is tracked separately; only public badges whose issuer identifies as IBM are eligible for automated import.",
   "categories": [
     {
       "id": "informationssicherheit",
@@ -45,6 +45,11 @@
       "id": "it-service-management",
       "label": "IT-Service-Management · ISO/IEC 20000",
       "path": "assets/nachweise/it-service-management/"
+    },
+    {
+      "id": "ibm-skillsbuild",
+      "label": "IBM SkillsBuild · Credly Digital Badges",
+      "path": "assets/nachweise/credly/"
     }
   ],
   "records": [
@@ -248,6 +253,20 @@
       "date_label": "Zertifikatsjahr",
       "credential_id": "QMG-2026-ICE-0016",
       "uploaded": false
+    },
+    {
+      "id": "ibm-credly-e1ec0302-f1e6-4055-935d-40547b65e4d2",
+      "category": "ibm-skillsbuild",
+      "record_type": "digital_badge",
+      "title": "Cybersecurity Fundamentals",
+      "issuer": "IBM SkillsBuild",
+      "date": "2026-12-25",
+      "credential_id": "e1ec0302-f1e6-4055-935d-40547b65e4d2",
+      "verification_url": "https://www.credly.com/badges/e1ec0302-f1e6-4055-935d-40547b65e4d2/public_url",
+      "badge_template_url": "https://www.credly.com/org/ibm-skillsbuild/badge/cybersecurity-fundamentals",
+      "uploaded": false,
+      "sync_source": "Credly public earner profile",
+      "last_checked": "2026-12-29"
     }
   ],
   "privacy_and_dsgvo": {
@@ -275,5 +294,15 @@
         "status_note": "Blockchain-Registrierung und Signierung im Original als ausstehend markiert."
       }
     ]
+  },
+  "credly_ibm_sync": {
+    "username": "puchadev",
+    "profile_url": "https://www.credly.com/users/puchadev",
+    "wallet_url": "https://www.credly.com/users/puchadev/badges/credly",
+    "source_endpoint": "https://www.credly.com/users/puchadev/badges.json",
+    "last_checked": "2026-12-29",
+    "badge_count": 1,
+    "issuer_filter": "IBM",
+    "automation": "GitHub Actions weekly sync; activated after merge to main"
   }
 }

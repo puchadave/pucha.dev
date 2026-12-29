@@ -112,8 +112,8 @@ def normalize_page(path: Path) -> tuple[str, bool]:
         content = ensure_meta(content, attr, key, value)
 
     # Use the official PUCHA|DEV symbol as the site favicon.
-    if not re.search(r'<link\\b(?=[^>]*\\brel=[\'"](?:shortcut )?icon[\'"])[^>]*>', content, re.I):
-        content = re.sub(r"</head\\s*>", '  <link rel="icon" href="/assets/brand/pucha-dev-mark.svg" type="image/svg+xml">\\n</head>', content, count=1, flags=re.I)
+    if not re.search(r'<link\b[^>]*\brel=["\'](?:shortcut )?icon["\']', content, re.I):
+        content = re.sub(r'</head\s*>', '  <link rel="icon" href="/assets/brand/pucha-dev-mark.svg" type="image/svg+xml">\n</head>', content, count=1, flags=re.I)
 
     # Structured WebPage data helps search engines identify each document.
     if not re.search(r'<script\b[^>]*type=["\']application/ld\+json["\']', content, re.I):

@@ -1,6 +1,6 @@
 # Persönliches Qualifikations- und Weiterbildungsportfolio
 
-Dieses Verzeichnis ist für geprüfte, öffentliche Kopien persönlicher Qualifikations-, Weiterbildungs- und Teilnahmebescheinigungen von David Puchalla vorgesehen.
+Dieses Verzeichnis enthält die strukturierte Dokumentation persönlicher Qualifikationsnachweise, Kursabschlüsse und Teilnahmebescheinigungen von David Puchalla.
 
 ## Archivstruktur
 
@@ -11,6 +11,7 @@ Dieses Verzeichnis ist für geprüfte, öffentliche Kopien persönlicher Qualifi
 - `unternehmenspraxis/` – Recht im Vertrieb und betriebliche Themen
 - `technologien/` – XR und digitale Zertifikatstechnologien
 - `weitere-weiterbildung/` – weitere Teilnahmebestätigungen
+- `credly/` – strukturierte Metadaten öffentlich sichtbarer IBM SkillsBuild Credly-Badges
 
 ## Veröffentlichungsregeln
 
@@ -18,31 +19,31 @@ Dieses Verzeichnis ist für geprüfte, öffentliche Kopien persönlicher Qualifi
 2. Vor Veröffentlichung wird jede einzelne Datei auf nicht benötigte personenbezogene Angaben geprüft, insbesondere Geburtsdaten, Anschriften, private Kontaktdaten, Kennnummern, Unterschriften und nicht öffentliche QR-Codes.
 3. Originalunterlagen bleiben unverändert. Für eine öffentliche Veröffentlichung wird bei Bedarf eine gesonderte, datensparsame Kopie erstellt.
 4. Eine Teilnahme- oder Kursbescheinigung wird nicht als staatlich anerkannter Abschluss, Berufszulassung, Akkreditierung oder Unternehmenszertifizierung bezeichnet.
-5. Statusangaben aus dem Originaldokument – beispielsweise eine noch ausstehende Blockchain-Registrierung – werden nicht weggelassen.
+5. Statusangaben aus dem Originaldokument – beispielsweise eine noch ausstehende Blockchain-Registrierung – werden sichtbar beibehalten.
 6. Dateien erhalten aussagekräftige, stabile und URL-freundliche Dateinamen.
-7. Verifikationslinks werden nur als direkte Zertifikatsprüfung bezeichnet, wenn sie tatsächlich auf genau diesen Nachweis verweisen. Allgemeine Upload-Prüfseiten werden nicht als individueller Verifikationslink ausgegeben.
+7. Verifikationslinks werden nur als direkte Zertifikatsprüfung bezeichnet, wenn sie tatsächlich auf genau diesen Nachweis verweisen.
 8. Urheberrechtlich geschützte Kursbücher oder vollständige Lehrmaterialien werden nicht als eigene Nachweise erneut veröffentlicht.
 
-## Aktueller Stand
+## Katalogumfang
 
-Das öffentliche Portfolio listet 17 aus dem zugänglichen PDF-Text identifizierbare Kursabschlüsse und Teilnahmebestätigungen sowie drei weitere ISO-bezogene persönliche Qualifikationsnachweise:
-- ISO/IEC 27001:2022 Information Security Associate™ – SkillFront
-- ISO/IEC 20000 IT Service Management Associate™ – SkillFront
-- ISO 27001 Information Security – Employee Training – QM-Guru
+Das Portfolio umfasst derzeit 22 Datensätze:
 
-Die SkillFront-Nachweise sind über die jeweiligen Badge-Ziele verlinkt. Die Original-PDF-Dateien dieser Zertifikate sind in diesem Repository noch nicht gespeichert. Das Manifest kennzeichnet deshalb `uploaded=false`.
+- 17 Kurse und Teilnahmebestätigungen aus der auswertbaren PDF-Sammlung
+- 2 persönliche SkillFront-Associate-Nachweise zu ISO/IEC 27001 und ISO/IEC 20000
+- 1 QM-Guru-Mitarbeiterschulung zu ISO 27001
+- 1 IBM SkillsBuild Digital Badge: Cybersecurity Fundamentals
+- 1 externer BCM-Prüfungs-/Zertifikatsnachweis von Science of Apps
+
+Zu jedem Datensatz existiert eine eigene redaktionelle Detailseite unter `/nachweise/qualifikationen/`. Die Detailseiten nennen Aussteller, Datum, Nachweisart und fachliche Einordnung und verlinken externe Verifikationsdienste, soweit vorhanden.
+
+## Originaldateien und Datenschutz
+
+**Status: Original-PDFs noch nicht in GitHub veröffentlicht.** Das Manifest führt deshalb `uploaded=false` und `published_originals=0`. Die Originaldateien müssen vor einem Upload einzeln geprüft werden. Unbereinigte Sammel-PDFs werden nicht veröffentlicht.
 
 ## IBM SkillsBuild / Credly
 
-Öffentlich sichtbare, IBM-ausgestellte Credly-Badges werden im Ordner `credly/` als strukturierte Metadaten geführt. Die Übersicht ist für die wöchentliche Synchronisierung über GitHub Actions vorbereitet. Der Job wird nach Merge des Pull Requests auf `main` aktiviert und liest den öffentlich zugänglichen Credly-Earner-JSON-Endpunkt `puchadev`. Die Synchronisierung ist issuer-gefiltert und übernimmt nur öffentlich gelistete Einträge, deren Aussteller eindeutig IBM nennt. Der JSON-Endpunkt ist ein nicht offiziell dokumentierter öffentlicher Credly-Feed, keine offizielle Issuer-API. Die individuelle Badge-Prüfung bleibt bei Credly.
+Öffentlich sichtbare, IBM-ausgestellte Credly-Badges werden in `credly/ibm-badges.json` als strukturierte Metadaten geführt. Die Übersicht ist für die wöchentliche Synchronisierung über GitHub Actions vorbereitet. Der Job wird nach Merge des Pull Requests auf `main` aktiviert und liest den öffentlichen Credly-Earner-JSON-Endpunkt des Profils `puchadev`. Der Endpunkt ist ein nicht offiziell dokumentierter öffentlicher Credly-Feed und keine offizielle Issuer-API. Es werden nur öffentlich gelistete Einträge übernommen, deren Aussteller eindeutig IBM nennt.
 
-## Datenschutz / DSGVO-bezogene Kursinhalte
+## Datenschutzbezogene Kursinhalte
 
-Die zugänglichen Teilnahmebescheinigungen dokumentieren Inhalte zu Datenschutz und Privatsphäre, unter anderem:
-- OPEN vhb: Cyber-Kriminalität und digitale Strafverfolgung – Strafverfahrensrecht, Datenschutz und Digitalisierung
-- FutureLearnLab: Social Media & Tools – Datenschutz und Privatsphäre in sozialen Netzwerken
-- FutureLearnLab: Digitaler Selbstschutz 3 – Umgang mit Daten und Geräten, Backups, Updates und Verschlüsselung
-
-In den zugänglichen Unterlagen wurde kein eigenständiger DSGVO-/GDPR-Zertifikatskurs identifiziert. Diese Einträge werden daher als Kursinhalte ausgewiesen und nicht als separates DSGVO-Zertifikat oder Datenschutzbeauftragten-Qualifikation dargestellt.
-
-Die redaktionelle Katalogisierung basiert auf einer lesbaren PDF-Kopie aus der ChatGPT-Dateibibliothek. Die ursprüngliche lokale Dateiquelle war in der Bearbeitungsumgebung nicht eingebunden. Nicht zuverlässig lesbare Seiten wurden nicht als zusätzliche Qualifikationen interpretiert.
+In den verfügbaren Teilnahmebescheinigungen wurden Datenschutz- und Privatsphäre-Themen unter anderem bei OPEN vhb „Cyber-Kriminalität und digitale Strafverfolgung“, FutureLearnLab „Social Media & Tools“ und „Digitaler Selbstschutz 3“ identifiziert. Ein eigenständiges DSGVO-/GDPR-Zertifikat wurde in den zugänglichen Unterlagen nicht identifiziert. Diese Einträge werden deshalb nicht als DSGVO-Zertifizierung oder Datenschutzbeauftragten-Qualifikation dargestellt.

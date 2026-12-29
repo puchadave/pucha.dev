@@ -27,6 +27,10 @@ jobs:
         uses: actions/configure-pages@v5
       - name: Prepare shared navigation and SEO metadata
         run: python3 scripts/prepare_site.py
+      - name: Optimize official brand banner
+        run: |
+          python3 -m pip install --disable-pip-version-check Pillow
+          python3 scripts/optimize_brand_assets.py
       - name: Upload static site
         uses: actions/upload-pages-artifact@v3
         with:

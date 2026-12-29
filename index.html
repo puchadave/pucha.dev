@@ -92,6 +92,12 @@ footer{padding:26px 0 38px;border-top:1px solid var(--line);color:var(--muted);f
 .foot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
 @media(max-width:850px){.grid.three{grid-template-columns:repeat(2,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:650px){nav{padding:14px 0;align-items:flex-start;flex-direction:column}.navlinks{gap:13px}.hero{padding:62px 0 54px}section{padding:48px 0}.grid,.grid.three,.steps{grid-template-columns:1fr}}
+
+.brand-banner{margin:38px 0 0;border:1px solid rgba(255,27,45,.38);border-radius:12px;overflow:hidden;background:#08090b;box-shadow:0 20px 60px rgba(0,0,0,.28)}
+.brand-banner img{display:block;width:100%;height:auto;max-height:560px;object-fit:cover}
+.brand-banner figcaption{padding:10px 15px;border-top:1px solid rgba(255,27,45,.25);color:#a1a1aa;font-size:.72rem;letter-spacing:.11em;text-transform:uppercase}
+@media(max-width:650px){.brand-banner{margin-top:24px;border-radius:8px}.brand-banner figcaption{font-size:.62rem;line-height:1.5}}
+
 </style>
 </head>
 <body>
@@ -114,6 +120,12 @@ footer{padding:26px 0 38px;border-top:1px solid var(--line);color:var(--muted);f
 <p class="lead"><strong>David Puchalla – Systemarchitekt &amp; Experte für Informationssicherheit und Notfallvorsorge (BCM).</strong><br>
 Mit PUCHA|DEV verbinde ich technische Architektur, Informationssicherheitsmanagement, Business Continuity Management und OSINT-gestützte Analyse. Ziel sind nachvollziehbare Entscheidungen, belastbare Sicherheitsstrukturen und ein Betrieb, der auch auf Störungen vorbereitet ist.</p>
 <div class="actions"><a class="button" href="/termin/">Termin anfragen</a><a class="button secondary" href="#kontakt">Kontakt aufnehmen</a><a class="button secondary" href="/profil.html">Profil und Arbeitsweise</a></div>
+<figure class="brand-banner">
+  <img src="/assets/brand/pucha-main-banner.webp"
+       alt="PUCHA|DEV: Systemarchitektur, Informationssicherheit, digitale Transformation, OSINT und Unternehmensberatung"
+       width="2688" height="1512" fetchpriority="high" decoding="async">
+  <figcaption>PUCHA|DEV · Technisch fundiert. Strategisch durchdacht. Unabhängig umgesetzt.</figcaption>
+</figure>
 </div></section>
 
 <section id="leistungen"><div class="wrap">

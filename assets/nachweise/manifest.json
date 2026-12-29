@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "updated_at": "2026-12-29",
-  "status": "awaiting_original_files",
+  "status": "awaiting_binary_upload",
   "published_originals": 0,
   "source_note": "Katalog aus einer in der ChatGPT-Dateibibliothek lesbaren PDF-Fassung erstellt. Der ursprüngliche lokale Dateiordner war in der Bearbeitungsumgebung nicht eingebunden.",
-  "records_note": "Das Portfolio enthält 17 aus der PDF-Sammlung auslesbare Kurse/Teilnahmebestätigungen, drei separate ISO-bezogene persönliche Nachweise, einen IBM-SkillsBuild-Credly-Badge und einen extern verlinkten BCM-Prüfungsnachweis. uploaded=false bedeutet: Original-PDF noch nicht in GitHub gespeichert. Jeder Datensatz besitzt eine eigene redaktionelle Detailseite.",
+  "records_note": "23 Datensätze: 17 Kurs- und Teilnahmebescheinigungen, 2 SkillFront-Associate-Nachweise, 1 IHK-Prüfungszeugnis, 1 QM-Guru-Mitarbeiterschulung, 1 IBM-SkillsBuild-Credly-Badge und 1 externer BCM-Verifikationsnachweis. 20 öffentliche PDF-Kopien sind datensparsam vorbereitet und unter file_path zugeordnet, aber noch nicht in GitHub hochgeladen; uploaded=false bleibt bis zur bestätigten Veröffentlichung gesetzt.",
   "categories": [
     {
       "id": "informationssicherheit",
@@ -55,6 +55,11 @@
       "id": "business-continuity-management",
       "label": "Business Continuity Management",
       "path": "assets/nachweise/business-continuity-management/"
+    },
+    {
+      "id": "berufsausbildung",
+      "label": "Berufsausbildung & IHK-Prüfungsnachweise",
+      "path": "assets/nachweise/berufsausbildung/"
     }
   ],
   "records": [
@@ -66,7 +71,8 @@
       "date_label": "Abschlussdatum",
       "workload_hours": 60,
       "uploaded": false,
-      "article_url": "https://pucha.dev/nachweise/qualifikationen/social-media-management/"
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/social-media-management/",
+      "file_path": "assets/nachweise/marketing-kommunikation/social-media-management-oncampus-2025.pdf"
     },
     {
       "id": "osint-001",
@@ -76,7 +82,8 @@
       "date": "2025-10-27",
       "date_label": "Ausstellungsdatum",
       "uploaded": false,
-      "article_url": "https://pucha.dev/nachweise/qualifikationen/open-source-intelligence/"
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/open-source-intelligence/",
+      "file_path": "assets/nachweise/osint-recherche/open-source-intelligence-basel-institute-2025.pdf"
     },
     {
       "id": "osint-002",
@@ -86,7 +93,8 @@
       "date": "2026-06-12",
       "date_label": "Ausstellungsdatum",
       "uploaded": false,
-      "article_url": "https://pucha.dev/nachweise/qualifikationen/data-cleaning-and-harvesting/"
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/data-cleaning-and-harvesting/",
+      "file_path": "assets/nachweise/osint-recherche/data-cleaning-and-harvesting-basel-institute-2026.pdf"
     },
     {
       "id": "marketing-002",
@@ -97,7 +105,8 @@
       "date_label": "Abschlussdatum",
       "workload_hours": 150,
       "uploaded": false,
-      "article_url": "https://pucha.dev/nachweise/qualifikationen/suchmaschinenmarketing/"
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/suchmaschinenmarketing/",
+      "file_path": "assets/nachweise/marketing-kommunikation/suchmaschinenmarketing-futurelearnlab-2025.pdf"
     },
     {
       "id": "security-001",
@@ -109,7 +118,8 @@
       "workload_hours": 40,
       "uploaded": false,
       "status_note": "Im Dokument steht, dass Blockchain-Registrierung und Signierung noch ausstehen.",
-      "article_url": "https://pucha.dev/nachweise/qualifikationen/digitaler-selbstschutz-3-daten-und-geraete/"
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/digitaler-selbstschutz-3-daten-und-geraete/",
+      "file_path": "assets/nachweise/informationssicherheit/digitaler-selbstschutz-3-daten-geraete-futurelearnlab-2026.pdf"
     },
     {
       "id": "security-002",
@@ -120,7 +130,8 @@
       "date_label": "Abschlussdatum",
       "workload_hours": 20,
       "uploaded": false,
-      "article_url": "https://pucha.dev/nachweise/qualifikationen/digitaler-selbstschutz-1-zugangsdaten/"
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/digitaler-selbstschutz-1-zugangsdaten/",
+      "file_path": "assets/nachweise/informationssicherheit/digitaler-selbstschutz-1-zugangsdaten-futurelearnlab-2025.pdf"
     },
     {
       "id": "security-003",
@@ -131,7 +142,8 @@
       "date_label": "Abschlussdatum",
       "workload_hours": 50,
       "uploaded": false,
-      "article_url": "https://pucha.dev/nachweise/qualifikationen/digitaler-selbstschutz-2-sicher-im-netz/"
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/digitaler-selbstschutz-2-sicher-im-netz/",
+      "file_path": "assets/nachweise/informationssicherheit/digitaler-selbstschutz-2-sicher-im-netz-futurelearnlab-2025.pdf"
     },
     {
       "id": "marketing-003",
@@ -142,7 +154,8 @@
       "date_label": "Abschlussdatum",
       "workload_hours": 30,
       "uploaded": false,
-      "article_url": "https://pucha.dev/nachweise/qualifikationen/persuasive-design/"
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/persuasive-design/",
+      "file_path": "assets/nachweise/marketing-kommunikation/persuasive-design-futurelearnlab-2025.pdf"
     },
     {
       "id": "technology-001",
@@ -152,7 +165,8 @@
       "date": "2025-08-16",
       "date_label": "Teilnahmedatum",
       "uploaded": false,
-      "article_url": "https://pucha.dev/nachweise/qualifikationen/digitale-zertifikate/"
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/digitale-zertifikate/",
+      "file_path": "assets/nachweise/technologien/digitale-zertifikate-futurelearnlab-2025.pdf"
     },
     {
       "id": "marketing-004",
@@ -163,7 +177,8 @@
       "date_label": "Abschlussdatum",
       "workload_hours": 30,
       "uploaded": false,
-      "article_url": "https://pucha.dev/nachweise/qualifikationen/medien-und-kommunikation/"
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/medien-und-kommunikation/",
+      "file_path": "assets/nachweise/marketing-kommunikation/medien-kommunikation-futurelearnlab-2024.pdf"
     },
     {
       "id": "marketing-005",
@@ -174,7 +189,8 @@
       "date_label": "Abschlussdatum",
       "workload_hours": 30,
       "uploaded": false,
-      "article_url": "https://pucha.dev/nachweise/qualifikationen/social-media-und-tools/"
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/social-media-und-tools/",
+      "file_path": "assets/nachweise/marketing-kommunikation/social-media-tools-futurelearnlab-2023.pdf"
     },
     {
       "id": "business-001",
@@ -185,7 +201,8 @@
       "date_label": "Abschlussdatum",
       "workload_hours": 30,
       "uploaded": false,
-      "article_url": "https://pucha.dev/nachweise/qualifikationen/recht-im-vertrieb-2/"
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/recht-im-vertrieb-2/",
+      "file_path": "assets/nachweise/unternehmenspraxis/recht-im-vertrieb-2-futurelearnlab-2023.pdf"
     },
     {
       "id": "business-002",
@@ -196,7 +213,8 @@
       "date_label": "Abschlussdatum",
       "workload_hours": 30,
       "uploaded": false,
-      "article_url": "https://pucha.dev/nachweise/qualifikationen/recht-im-vertrieb-1/"
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/recht-im-vertrieb-1/",
+      "file_path": "assets/nachweise/unternehmenspraxis/recht-im-vertrieb-1-futurelearnlab-2023.pdf"
     },
     {
       "id": "technology-002",
@@ -206,7 +224,8 @@
       "date": "2026-06-16",
       "date_label": "Download der Bescheinigung",
       "uploaded": false,
-      "article_url": "https://pucha.dev/nachweise/qualifikationen/neue-realitaeten-ar-vr/"
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/neue-realitaeten-ar-vr/",
+      "file_path": "assets/nachweise/technologien/neue-realitaeten-ar-vr-open-vhb-2026.pdf"
     },
     {
       "id": "osint-003",
@@ -216,7 +235,8 @@
       "date": "2025-10-01",
       "date_label": "Download der Bescheinigung",
       "uploaded": false,
-      "article_url": "https://pucha.dev/nachweise/qualifikationen/osint-fake-news-desinformation/"
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/osint-fake-news-desinformation/",
+      "file_path": "assets/nachweise/osint-recherche/osint-fake-news-desinformation-open-vhb-2025.pdf"
     },
     {
       "id": "osint-004",
@@ -226,7 +246,8 @@
       "date": "2024-08-17",
       "date_label": "Download der Bescheinigung",
       "uploaded": false,
-      "article_url": "https://pucha.dev/nachweise/qualifikationen/cyberkriminalitaet-digitale-strafverfolgung/"
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/cyberkriminalitaet-digitale-strafverfolgung/",
+      "file_path": "assets/nachweise/osint-recherche/cyberkriminalitaet-digitale-strafverfolgung-open-vhb-2024.pdf"
     },
     {
       "id": "support-001",
@@ -239,7 +260,8 @@
       "workload_unit": "Unterrichtseinheit",
       "document_type": "Teilnahmebestätigung",
       "uploaded": false,
-      "article_url": "https://pucha.dev/nachweise/qualifikationen/psychische-erste-hilfe/"
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/psychische-erste-hilfe/",
+      "file_path": "assets/nachweise/weitere-weiterbildung/psychische-erste-hilfe-johanniter-2026.pdf"
     },
     {
       "id": "iso-27001-associate",
@@ -252,7 +274,8 @@
       "credential_id": "99083765767087",
       "verification_url": "https://www.skillfront.com/Badges/99083765767087",
       "uploaded": false,
-      "article_url": "https://pucha.dev/nachweise/qualifikationen/iso-iec-27001-information-security-associate/"
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/iso-iec-27001-information-security-associate/",
+      "file_path": "assets/nachweise/iso-managementsysteme/iso-iec-27001-information-security-associate-skillfront-2026.pdf"
     },
     {
       "id": "iso-20000-associate",
@@ -265,7 +288,8 @@
       "credential_id": "97831472998834",
       "verification_url": "https://www.skillfront.com/Badges/97831472998834",
       "uploaded": false,
-      "article_url": "https://pucha.dev/nachweise/qualifikationen/iso-iec-20000-it-service-management-associate/"
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/iso-iec-20000-it-service-management-associate/",
+      "file_path": "assets/nachweise/it-service-management/iso-iec-20000-it-service-management-associate-skillfront-2026.pdf"
     },
     {
       "id": "iso-27001-employee-training",
@@ -307,6 +331,19 @@
       "result_note": "Die vorhandene Verifikationsseite weist 100 % mit Auszeichnung aus.",
       "uploaded": false,
       "article_url": "https://pucha.dev/nachweise/qualifikationen/bcm-science-of-apps/"
+    },
+    {
+      "id": "ihk-fachkraft-lagerlogistik-2013",
+      "category": "berufsausbildung",
+      "record_type": "ihk_final_examination_certificate",
+      "title": "Fachkraft für Lagerlogistik",
+      "issuer": "Südwestfälische Industrie- und Handelskammer zu Hagen",
+      "date": "2013-06-25",
+      "date_label": "Ausstellungsdatum des Prüfungszeugnisses",
+      "result": "Bestanden · befriedigend · 68 Punkte",
+      "file_path": "assets/nachweise/berufsausbildung/fachkraft-fuer-lagerlogistik-ihk-pruefungszeugnis-2013-datensparsam.pdf",
+      "uploaded": false,
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/fachkraft-fuer-lagerlogistik-ihk-2013/"
     }
   ],
   "privacy_and_dsgvo": {

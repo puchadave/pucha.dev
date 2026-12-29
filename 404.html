@@ -2,22 +2,26 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,follow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#0a0a0d">
 <title>Seite nicht gefunden | PUCHA|DEV</title>
+<meta name="description" content="Die angeforderte Seite wurde nicht gefunden. Zurück zur PUCHA|DEV-Startseite oder direkt zu Profil und Leistungen.">
+<meta name="robots" content="noindex,follow">
 <style>
-:root{color-scheme:dark;background:#0a0a0d;color:#f4f4f6;font:16px/1.6 system-ui,sans-serif}
-*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px}
-main{max-width:650px;text-align:center}h1{font-size:clamp(3rem,12vw,6rem);line-height:1;margin:0;color:#ff1b2d}
-p{color:#c4c4ce}.brand{font-weight:900;letter-spacing:.08em;color:#fff;text-decoration:none}
-a.button{display:inline-block;margin-top:18px;padding:12px 18px;background:#ff1b2d;color:white;text-decoration:none;border-radius:5px;font-weight:800}
+:root{color-scheme:dark;--bg:#0a0a0d;--panel:#15151c;--text:#f4f4f5;--muted:#a1a1aa;--red:#ff1b2d;--line:#343740}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{width:min(700px,calc(100% - 36px));padding:42px;background:var(--panel);border:1px solid var(--line);border-radius:10px}
+.brand{font-weight:950;letter-spacing:.06em;text-decoration:none;color:#fff}.brand span,h1{color:var(--red)}
+h1{font-size:clamp(3rem,9vw,5.5rem);line-height:1;margin:28px 0 10px}
+p{color:var(--muted)}nav{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+a.button{display:inline-block;padding:10px 14px;border:1px solid var(--red);border-radius:5px;background:var(--red);color:#fff;text-decoration:none;font-weight:800}
+a.secondary{background:transparent}
 </style>
 </head>
 <body><main>
-<a class="brand" href="/">PUCHA|DEV</a>
+<a class="brand" href="/">PUCHA<span>|</span>DEV</a>
 <h1>404</h1>
 <h2>Diese Seite wurde nicht gefunden.</h2>
-<p>Die Adresse ist möglicherweise veraltet oder die Seite wurde verschoben.</p>
-<a class="button" href="/">Zur Startseite</a>
+<p>Die Adresse ist möglicherweise veraltet oder wurde verschoben. Nutze die Navigation, um zu den aktuellen Inhalten zu gelangen.</p>
+<nav aria-label="Hilfsnavigation"><a class="button" href="/">Startseite</a><a class="button secondary" href="/profil.html">Profil</a><a class="button secondary" href="/nachweise/">Nachweise</a></nav>
 </main></body></html>

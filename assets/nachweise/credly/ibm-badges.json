@@ -1,0 +1,34 @@
+{
+  "source": "Credly public earner profile",
+  "profile_url": "https://www.credly.com/users/puchadev",
+  "wallet_url": "https://www.credly.com/users/puchadev/badges/credly",
+  "source_endpoint": "https://www.credly.com/users/puchadev/badges.json",
+  "updated_at": "2026-12-29",
+  "badge_count": 1,
+  "badges": [
+    {
+      "id": "e1ec0302-f1e6-4055-935d-40547b65e4d2",
+      "name": "Cybersecurity Fundamentals",
+      "issuer": "IBM SkillsBuild",
+      "issued_on": "2026-12-25",
+      "expires_on": null,
+      "state": "public",
+      "description": "Foundational understanding of cybersecurity concepts, threats, attack types, social engineering, cryptography and security strategies, including prevention, detection and response to cyber attacks.",
+      "skills": [
+        "Cryptography",
+        "Cyber Attacks",
+        "Cybersecurity",
+        "Cybersecurity Risk Management",
+        "Cyber Threat Intelligence",
+        "Incident Response",
+        "Information Security",
+        "Social Engineering",
+        "Threat Detection",
+        "Vulnerability Management"
+      ],
+      "image_url": null,
+      "credential_url": "https://www.credly.com/badges/e1ec0302-f1e6-4055-935d-40547b65e4d2/public_url",
+      "badge_template_url": "https://www.credly.com/org/ibm-skillsbuild/badge/cybersecurity-fundamentals"
+    }
+  ]
+}

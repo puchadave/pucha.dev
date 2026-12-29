@@ -4,7 +4,7 @@
   "status": "awaiting_original_files",
   "published_originals": 0,
   "source_note": "Katalog aus einer in der ChatGPT-Dateibibliothek lesbaren PDF-Fassung erstellt. Der ursprüngliche lokale Dateiordner war in der Bearbeitungsumgebung nicht eingebunden.",
-  "records_note": "Die records enthalten sowohl die 17 aus der PDF-Sammlung eindeutig auslesbaren Kurse/Teilnahmebestätigungen als auch drei separate ISO-bezogene persönliche Nachweise. uploaded=false bedeutet: Original-PDF noch nicht in GitHub gespeichert. Die drei ISO-bezogenen persönlichen Nachweise sind separat katalogisiert; die Original-PDFs sind noch nicht in GitHub gespeichert. IBM SkillsBuild Credly profile is tracked separately; only public badges whose issuer identifies as IBM are eligible for automated import.",
+  "records_note": "Das Portfolio enthält 17 aus der PDF-Sammlung auslesbare Kurse/Teilnahmebestätigungen, drei separate ISO-bezogene persönliche Nachweise, einen IBM-SkillsBuild-Credly-Badge und einen extern verlinkten BCM-Prüfungsnachweis. uploaded=false bedeutet: Original-PDF noch nicht in GitHub gespeichert. Jeder Datensatz besitzt eine eigene redaktionelle Detailseite.",
   "categories": [
     {
       "id": "informationssicherheit",
@@ -50,6 +50,11 @@
       "id": "ibm-skillsbuild",
       "label": "IBM SkillsBuild · Credly Digital Badges",
       "path": "assets/nachweise/credly/"
+    },
+    {
+      "id": "business-continuity-management",
+      "label": "Business Continuity Management",
+      "path": "assets/nachweise/business-continuity-management/"
     }
   ],
   "records": [
@@ -60,7 +65,8 @@
       "date": "2025-10-07",
       "date_label": "Abschlussdatum",
       "workload_hours": 60,
-      "uploaded": false
+      "uploaded": false,
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/social-media-management/"
     },
     {
       "id": "osint-001",
@@ -69,7 +75,8 @@
       "issuer": "Basel Institute on Governance",
       "date": "2025-10-27",
       "date_label": "Ausstellungsdatum",
-      "uploaded": false
+      "uploaded": false,
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/open-source-intelligence/"
     },
     {
       "id": "osint-002",
@@ -78,7 +85,8 @@
       "issuer": "International Centre for Asset Recovery / Basel Institute on Governance",
       "date": "2026-06-12",
       "date_label": "Ausstellungsdatum",
-      "uploaded": false
+      "uploaded": false,
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/data-cleaning-and-harvesting/"
     },
     {
       "id": "marketing-002",
@@ -88,7 +96,8 @@
       "date": "2025-08-18",
       "date_label": "Abschlussdatum",
       "workload_hours": 150,
-      "uploaded": false
+      "uploaded": false,
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/suchmaschinenmarketing/"
     },
     {
       "id": "security-001",
@@ -99,7 +108,8 @@
       "date_label": "Abschlussdatum",
       "workload_hours": 40,
       "uploaded": false,
-      "status_note": "Im Dokument steht, dass Blockchain-Registrierung und Signierung noch ausstehen."
+      "status_note": "Im Dokument steht, dass Blockchain-Registrierung und Signierung noch ausstehen.",
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/digitaler-selbstschutz-3-daten-und-geraete/"
     },
     {
       "id": "security-002",
@@ -109,7 +119,8 @@
       "date": "2025-09-01",
       "date_label": "Abschlussdatum",
       "workload_hours": 20,
-      "uploaded": false
+      "uploaded": false,
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/digitaler-selbstschutz-1-zugangsdaten/"
     },
     {
       "id": "security-003",
@@ -119,7 +130,8 @@
       "date": "2025-08-28",
       "date_label": "Abschlussdatum",
       "workload_hours": 50,
-      "uploaded": false
+      "uploaded": false,
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/digitaler-selbstschutz-2-sicher-im-netz/"
     },
     {
       "id": "marketing-003",
@@ -129,7 +141,8 @@
       "date": "2025-08-16",
       "date_label": "Abschlussdatum",
       "workload_hours": 30,
-      "uploaded": false
+      "uploaded": false,
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/persuasive-design/"
     },
     {
       "id": "technology-001",
@@ -138,7 +151,8 @@
       "issuer": "FutureLearnLab",
       "date": "2025-08-16",
       "date_label": "Teilnahmedatum",
-      "uploaded": false
+      "uploaded": false,
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/digitale-zertifikate/"
     },
     {
       "id": "marketing-004",
@@ -148,7 +162,8 @@
       "date": "2024-10-22",
       "date_label": "Abschlussdatum",
       "workload_hours": 30,
-      "uploaded": false
+      "uploaded": false,
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/medien-und-kommunikation/"
     },
     {
       "id": "marketing-005",
@@ -158,7 +173,8 @@
       "date": "2023-12-26",
       "date_label": "Abschlussdatum",
       "workload_hours": 30,
-      "uploaded": false
+      "uploaded": false,
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/social-media-und-tools/"
     },
     {
       "id": "business-001",
@@ -168,7 +184,8 @@
       "date": "2023-12-21",
       "date_label": "Abschlussdatum",
       "workload_hours": 30,
-      "uploaded": false
+      "uploaded": false,
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/recht-im-vertrieb-2/"
     },
     {
       "id": "business-002",
@@ -178,7 +195,8 @@
       "date": "2023-12-11",
       "date_label": "Abschlussdatum",
       "workload_hours": 30,
-      "uploaded": false
+      "uploaded": false,
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/recht-im-vertrieb-1/"
     },
     {
       "id": "technology-002",
@@ -187,7 +205,8 @@
       "issuer": "OPEN vhb",
       "date": "2026-06-16",
       "date_label": "Download der Bescheinigung",
-      "uploaded": false
+      "uploaded": false,
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/neue-realitaeten-ar-vr/"
     },
     {
       "id": "osint-003",
@@ -196,7 +215,8 @@
       "issuer": "OPEN vhb",
       "date": "2025-10-01",
       "date_label": "Download der Bescheinigung",
-      "uploaded": false
+      "uploaded": false,
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/osint-fake-news-desinformation/"
     },
     {
       "id": "osint-004",
@@ -205,7 +225,8 @@
       "issuer": "OPEN vhb",
       "date": "2024-08-17",
       "date_label": "Download der Bescheinigung",
-      "uploaded": false
+      "uploaded": false,
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/cyberkriminalitaet-digitale-strafverfolgung/"
     },
     {
       "id": "support-001",
@@ -217,7 +238,8 @@
       "workload": 1,
       "workload_unit": "Unterrichtseinheit",
       "document_type": "Teilnahmebestätigung",
-      "uploaded": false
+      "uploaded": false,
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/psychische-erste-hilfe/"
     },
     {
       "id": "iso-27001-associate",
@@ -229,7 +251,8 @@
       "date_label": "Ausstellungsdatum",
       "credential_id": "99083765767087",
       "verification_url": "https://www.skillfront.com/Badges/99083765767087",
-      "uploaded": false
+      "uploaded": false,
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/iso-iec-27001-information-security-associate/"
     },
     {
       "id": "iso-20000-associate",
@@ -241,7 +264,8 @@
       "date_label": "Ausstellungsdatum",
       "credential_id": "97831472998834",
       "verification_url": "https://www.skillfront.com/Badges/97831472998834",
-      "uploaded": false
+      "uploaded": false,
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/iso-iec-20000-it-service-management-associate/"
     },
     {
       "id": "iso-27001-employee-training",
@@ -252,7 +276,8 @@
       "date": "2026",
       "date_label": "Zertifikatsjahr",
       "credential_id": "QMG-2026-ICE-0016",
-      "uploaded": false
+      "uploaded": false,
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/iso-27001-employee-training-qm-guru/"
     },
     {
       "id": "ibm-credly-e1ec0302-f1e6-4055-935d-40547b65e4d2",
@@ -266,7 +291,22 @@
       "badge_template_url": "https://www.credly.com/org/ibm-skillsbuild/badge/cybersecurity-fundamentals",
       "uploaded": false,
       "sync_source": "Credly public earner profile",
-      "last_checked": "2026-12-29"
+      "last_checked": "2026-12-29",
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/ibm-skillsbuild-cybersecurity-fundamentals/"
+    },
+    {
+      "id": "bcm-science-of-apps",
+      "category": "business-continuity-management",
+      "record_type": "external_verified_credential",
+      "title": "Business Continuity Management (BCM) – Science of Apps",
+      "issuer": "Science of Apps",
+      "date": null,
+      "date_label": "Im sichtbaren Nachweis nicht ausgewiesen",
+      "credential_id": "SOA-BCM-WA8B-5X3Y",
+      "verification_url": "https://scienceofapps.com/certification/verify/?id=SOA-BCM-WA8B-5X3Y",
+      "result_note": "Die vorhandene Verifikationsseite weist 100 % mit Auszeichnung aus.",
+      "uploaded": false,
+      "article_url": "https://pucha.dev/nachweise/qualifikationen/bcm-science-of-apps/"
     }
   ],
   "privacy_and_dsgvo": {

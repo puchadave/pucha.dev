@@ -1,0 +1,45 @@
+name: Sync IBM SkillsBuild badges from Credly
+
+on:
+  schedule:
+    - cron: "15 6 * * 1"
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+    paths:
+      - ".github/workflows/sync-credly-ibm.yml"
+      - "scripts/sync_credly_ibm_badges.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: "credly-ibm-sync"
+  cancel-in-progress: false
+
+jobs:
+  sync-ibm-badges:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Sync public IBM badges from Credly
+        run: python scripts/sync_credly_ibm_badges.py
+
+      - name: Commit refreshed portfolio data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/nachweise/credly/ibm-badges.json assets/nachweise/manifest.json nachweise/ibm-skillsbuild/index.html
+          if git diff --cached --quiet; then
+            echo "Credly data is already up to date."
+          else
+            git commit -m "chore: sync IBM SkillsBuild Credly badges"
+            git push
+          fi

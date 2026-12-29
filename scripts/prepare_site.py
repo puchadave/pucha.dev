@@ -74,6 +74,11 @@ def ensure_meta(content: str, attr: str, key: str, value: str) -> str:
 
 def normalize_page(path: Path) -> tuple[str, bool]:
     content = path.read_text(encoding="utf-8")
+    # Keep public contact details consistent across all generated HTML pages.
+    content = content.replace("David.puchalla@web.de", "contact@puchalla.email")
+    content = content.replace("+49 1579 0428058", "+49 23 71 / 65 89 717")
+    content = content.replace("tel:+4915790428058", "tel:+4923716589717")
+    content = content.replace(">WhatsApp</a>", ">E-Mail</a>")
     canonical = page_url(path)
     title_match = re.search(r"<title[^>]*>(.*?)</title>", content, re.I | re.S)
     title = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", title_match.group(1)))).strip() if title_match else "PUCHA|DEV"

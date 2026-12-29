@@ -5,6 +5,7 @@ Dieses Verzeichnis ist für geprüfte, öffentliche Kopien persönlicher Qualifi
 ## Archivstruktur
 
 - `informationssicherheit/` – Informationssicherheit, Cybersecurity und digitaler Selbstschutz
+- `iso-managementsysteme/` – persönliche Nachweise zu ISO/IEC 27001, ISO/IEC 20000 und Mitarbeiterschulungen
 - `osint-recherche/` – OSINT, Recherche, Informationsanalyse und digitale Strafverfolgung
 - `marketing-kommunikation/` – ergänzende Kurse zu Suchmaschinenmarketing, Social Media, Kommunikation und Persuasive Design
 - `unternehmenspraxis/` – Recht im Vertrieb und betriebliche Themen
@@ -20,9 +21,24 @@ Dieses Verzeichnis ist für geprüfte, öffentliche Kopien persönlicher Qualifi
 5. Statusangaben aus dem Originaldokument – beispielsweise eine noch ausstehende Blockchain-Registrierung – werden nicht weggelassen.
 6. Dateien erhalten aussagekräftige, stabile und URL-freundliche Dateinamen.
 7. Verifikationslinks werden nur als direkte Zertifikatsprüfung bezeichnet, wenn sie tatsächlich auf genau diesen Nachweis verweisen. Allgemeine Upload-Prüfseiten werden nicht als individueller Verifikationslink ausgegeben.
+8. Urheberrechtlich geschützte Kursbücher oder vollständige Lehrmaterialien werden nicht als eigene Nachweise erneut veröffentlicht.
 
 ## Aktueller Stand
 
-Das Portfolio enthält eine redaktionelle Übersicht von 17 aus dem zugänglichen PDF-Text identifizierbaren Kursabschlüssen und Teilnahmebestätigungen. Die Original-PDF-Dateien sind noch nicht in diesem Repository veröffentlicht; `published_originals` im Manifest steht deshalb auf `0`.
+Das öffentliche Portfolio listet 17 aus dem zugänglichen PDF-Text identifizierbare Kursabschlüsse und Teilnahmebestätigungen sowie drei weitere ISO-bezogene persönliche Qualifikationsnachweise:
+- ISO/IEC 27001:2022 Information Security Associate™ – SkillFront
+- ISO/IEC 20000 IT Service Management Associate™ – SkillFront
+- ISO 27001 Information Security – Employee Training – QM-Guru
 
-Die Katalogisierung basiert auf einer lesbaren PDF-Kopie aus der ChatGPT-Dateibibliothek. Die ursprüngliche lokale Dateiquelle war in der Bearbeitungsumgebung nicht eingebunden. Nicht zuverlässig lesbare Seiten wurden nicht als zusätzliche Qualifikationen interpretiert.
+Die SkillFront-Nachweise sind über die jeweiligen Badge-Ziele verlinkt. Die Original-PDF-Dateien dieser Zertifikate sind in diesem Repository noch nicht gespeichert. Das Manifest kennzeichnet deshalb `uploaded=false`.
+
+## Datenschutz / DSGVO-bezogene Kursinhalte
+
+Die zugänglichen Teilnahmebescheinigungen dokumentieren Inhalte zu Datenschutz und Privatsphäre, unter anderem:
+- OPEN vhb: Cyber-Kriminalität und digitale Strafverfolgung – Strafverfahrensrecht, Datenschutz und Digitalisierung
+- FutureLearnLab: Social Media & Tools – Datenschutz und Privatsphäre in sozialen Netzwerken
+- FutureLearnLab: Digitaler Selbstschutz 3 – Umgang mit Daten und Geräten, Backups, Updates und Verschlüsselung
+
+In den zugänglichen Unterlagen wurde kein eigenständiger DSGVO-/GDPR-Zertifikatskurs identifiziert. Diese Einträge werden daher als Kursinhalte ausgewiesen und nicht als separates DSGVO-Zertifikat oder Datenschutzbeauftragten-Qualifikation dargestellt.
+
+Die redaktionelle Katalogisierung basiert auf einer lesbaren PDF-Kopie aus der ChatGPT-Dateibibliothek. Die ursprüngliche lokale Dateiquelle war in der Bearbeitungsumgebung nicht eingebunden. Nicht zuverlässig lesbare Seiten wurden nicht als zusätzliche Qualifikationen interpretiert.

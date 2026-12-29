@@ -5,7 +5,9 @@ from PIL import Image, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "assets" / "banner_link_puchadev_v3.jpeg"
-TARGET = ROOT / "assets" / "brand" / "pucha-main-banner.webp"\nLOGO_SOURCE = ROOT / "assets" / "brand-source" / "pucha-logo-schrift.png"\nLOGO_TARGET = ROOT / "assets" / "brand" / "pucha-logo-schrift.webp"
+TARGET = ROOT / "assets" / "brand" / "pucha-main-banner.webp"
+LOGO_SOURCE = ROOT / "assets" / "brand-source" / "pucha-logo-schrift.png"
+LOGO_TARGET = ROOT / "assets" / "brand" / "pucha-logo-schrift.webp"
 
 def main() -> None:
     if not SOURCE.is_file():

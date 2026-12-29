@@ -28,3 +28,7 @@ The build creates responsive WebP variants at suitable widths, preserves aspect 
 - GitHub Pages workflow: `.github/workflows/pages.yml`
 - Default branch: `main`
 - Custom domain: `pucha.dev`
+
+## Header logo
+
+The shared navigation renders the official `logo_schrift.png` asset as an image only. Transparent outer padding is trimmed during the build, while the logo artwork and its proportions are preserved. The image scales naturally instead of being forced into a square or a fixed-width placeholder.

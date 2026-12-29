@@ -4,7 +4,7 @@
   "status": "awaiting_original_files",
   "published_originals": 0,
   "source_note": "Katalog aus einer in der ChatGPT-Dateibibliothek lesbaren PDF-Fassung erstellt. Der ursprüngliche lokale Dateiordner war in der Bearbeitungsumgebung nicht eingebunden.",
-  "records_note": "Die Einträge sind redaktionell ausgelesene Dokumentdaten, keine Originaldateien. uploaded=false bedeutet: Original-PDF noch nicht in GitHub gespeichert. Mehrere Schlussseiten der PDF-Sammlung waren textlich nicht zuverlässig lesbar und wurden nicht als Nachweise behauptet.",
+  "records_note": "Die records enthalten sowohl die 17 aus der PDF-Sammlung eindeutig auslesbaren Kurse/Teilnahmebestätigungen als auch drei separate ISO-bezogene persönliche Nachweise. uploaded=false bedeutet: Original-PDF noch nicht in GitHub gespeichert.",
   "categories": [
     {
       "id": "informationssicherheit",
@@ -35,6 +35,11 @@
       "id": "weitere-weiterbildung",
       "label": "Weitere Teilnahmebestätigungen",
       "path": "assets/nachweise/weitere-weiterbildung/"
+    },
+    {
+      "id": "iso-managementsysteme",
+      "label": "ISO-Managementsysteme & persönliche Qualifikationen",
+      "path": "assets/nachweise/iso-managementsysteme/"
     }
   ],
   "records": [
@@ -203,6 +208,67 @@
       "workload_unit": "Unterrichtseinheit",
       "document_type": "Teilnahmebestätigung",
       "uploaded": false
+    },
+    {
+      "id": "iso-27001-associate",
+      "category": "iso-managementsysteme",
+      "record_type": "personal_certification",
+      "title": "ISO/IEC 27001:2022 Information Security Associate™",
+      "issuer": "SkillFront",
+      "date": "2026-08-16",
+      "date_label": "Ausstellungsdatum",
+      "credential_id": "99083765767087",
+      "verification_url": "https://www.skillfront.com/Badges/99083765767087",
+      "uploaded": false
+    },
+    {
+      "id": "iso-20000-associate",
+      "category": "iso-managementsysteme",
+      "record_type": "personal_certification",
+      "title": "ISO/IEC 20000 IT Service Management Associate™",
+      "issuer": "SkillFront",
+      "date": "2026-08-16",
+      "date_label": "Ausstellungsdatum",
+      "credential_id": "97831472998834",
+      "verification_url": "https://www.skillfront.com/Badges/97831472998834",
+      "uploaded": false
+    },
+    {
+      "id": "iso-27001-employee-training",
+      "category": "iso-managementsysteme",
+      "record_type": "employee_training",
+      "title": "ISO 27001 Information Security – Employee Training",
+      "issuer": "QM-Guru",
+      "date": "2026",
+      "date_label": "Zertifikatsjahr",
+      "credential_id": "QMG-2026-ICE-0016",
+      "uploaded": false
     }
-  ]
+  ],
+  "privacy_and_dsgvo": {
+    "label": "Datenschutz- und DSGVO-bezogene Kursinhalte",
+    "standalone_gdpr_certificate_found": false,
+    "note": "In den zugänglichen persönlichen Unterlagen wurde kein eigenständiges DSGVO-/GDPR-Zertifikat und kein separater DSGVO-Lehrgangsnachweis identifiziert. Belegt sind Datenschutzinhalte in den nachfolgenden Teilnahmenachweisen.",
+    "evidence": [
+      {
+        "record_id": "osint-004",
+        "topic": "Strafverfahrensrecht, Datenschutz und Digitalisierung",
+        "issuer": "OPEN vhb",
+        "date": "2024-08-17"
+      },
+      {
+        "record_id": "marketing-005",
+        "topic": "Datenschutz und Privatsphäre in sozialen Netzwerken",
+        "issuer": "FutureLearnLab",
+        "date": "2023-12-26"
+      },
+      {
+        "record_id": "security-001",
+        "topic": "Daten- und Geräteschutz, Backups, Updates, Software-Hygiene und Verschlüsselung",
+        "issuer": "FutureLearnLab",
+        "date": "2026-03-01",
+        "status_note": "Blockchain-Registrierung und Signierung im Original als ausstehend markiert."
+      }
+    ]
+  }
 }

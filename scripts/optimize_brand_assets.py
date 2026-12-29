@@ -91,13 +91,13 @@ def main() -> None:
     TARGET.mkdir(parents=True, exist_ok=True)
     report = {
         "logo": save_logo(),
+        "social_preview": save_social_preview(),
         "homepage_banner": save_responsive("pucha-main-banner.jpeg", "pucha-main-banner", 86),
         "it_infrastructure": save_responsive("IT-Infra-1.jpeg", "it-infra", 85),
         "cybersecurity": save_responsive("Cybersec-2.jpeg", "cybersec", 85),
         "profile_portrait": save_responsive("me.jpeg", "profile-photo", 88),
-        "brand_origin": save_responsive("Von SUSE zu PUCHA_DEV.png", "brand-origin", 88),
+        "brand_origin": save_responsive("Von-SUSE-zu-PUCHA_DEV.png", "brand-origin", 88),
     }
-    report["social_preview"] = save_social_preview()
     report_path = TARGET / "asset-optimization-report.json"
     report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Asset report: {report_path.relative_to(ROOT)}")

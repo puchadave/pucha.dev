@@ -43,7 +43,7 @@ STYLE = """
 .pucha-site-nav a{color:#e8e8eb;text-decoration:none;font-size:.82rem;font-weight:650;line-height:1.35;white-space:nowrap;padding:9px 0;border-bottom:2px solid transparent;transition:color .15s ease,border-color .15s ease}
 .pucha-site-nav a:hover,.pucha-site-nav a[aria-current=page]{color:#fff;border-bottom-color:#ff1b2d}
 .pucha-site-nav a:focus-visible,.pucha-site-brand:focus-visible{outline:2px solid #ff1b2d;outline-offset:4px;border-radius:2px}
-@media(max-width:900px){.pucha-site-header__inner{display:block;padding:12px 16px 8px}.pucha-site-brand{display:inline-block;margin-bottom:8px}.pucha-site-nav{justify-content:flex-start;overflow-x:auto;overflow-y:hidden;gap:18px;padding:0 0 5px;scrollbar-width:thin;scrollbar-color:#ff1b2d #202027}.pucha-site-nav a{font-size:.78rem}}
+@media(max-width:1100px){.pucha-site-header__inner{display:block;padding:12px 16px 8px}.pucha-site-brand{display:inline-block;margin-bottom:8px}.pucha-site-nav{justify-content:flex-start;overflow-x:auto;overflow-y:hidden;gap:18px;padding:0 0 5px;scrollbar-width:thin;scrollbar-color:#ff1b2d #202027}.pucha-site-nav a{font-size:.78rem}}
 @media(prefers-reduced-motion:reduce){.pucha-site-nav a{transition:none}}
 """
 

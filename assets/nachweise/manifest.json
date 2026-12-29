@@ -40,6 +40,11 @@
       "id": "iso-managementsysteme",
       "label": "ISO-Managementsysteme & persönliche Qualifikationen",
       "path": "assets/nachweise/iso-managementsysteme/"
+    },
+    {
+      "id": "it-service-management",
+      "label": "IT-Service-Management · ISO/IEC 20000",
+      "path": "assets/nachweise/it-service-management/"
     }
   ],
   "records": [

@@ -26,9 +26,10 @@ Dieses Verzeichnis enthält die strukturierte Dokumentation persönlicher Qualif
 
 ## Katalogumfang
 
-Das Portfolio umfasst derzeit 22 Datensätze:
+Das Portfolio umfasst derzeit 23 Datensätze:
 
 - 17 Kurse und Teilnahmebestätigungen aus der auswertbaren PDF-Sammlung
+- 1 IHK-Prüfungszeugnis: Fachkraft für Lagerlogistik (25.06.2013), öffentlich nur als datensparsame Kopie ohne Geburtsdatum
 - 2 persönliche SkillFront-Associate-Nachweise zu ISO/IEC 27001 und ISO/IEC 20000
 - 1 QM-Guru-Mitarbeiterschulung zu ISO 27001
 - 1 IBM SkillsBuild Digital Badge: Cybersecurity Fundamentals
@@ -38,7 +39,7 @@ Zu jedem Datensatz existiert eine eigene redaktionelle Detailseite unter `/nachw
 
 ## Originaldateien und Datenschutz
 
-**Status: Original-PDFs noch nicht in GitHub veröffentlicht.** Das Manifest führt deshalb `uploaded=false` und `published_originals=0`. Die Originaldateien müssen vor einem Upload einzeln geprüft werden. Unbereinigte Sammel-PDFs werden nicht veröffentlicht.
+**Status: Öffentliche PDF-Kopien vorbereitet, Upload in GitHub noch ausstehend.** Das Manifest führt bis zur bestätigten Übertragung `uploaded=false` und `published_originals=0`. Die Originaldateien müssen vor einem Upload einzeln geprüft werden. Unbereinigte Sammel-PDFs werden nicht veröffentlicht.
 
 ## IBM SkillsBuild / Credly
 

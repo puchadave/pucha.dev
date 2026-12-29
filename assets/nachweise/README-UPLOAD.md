@@ -1,6 +1,8 @@
 # Öffentliche Nachweisdateien – PUCHA|DEV
 
-Dieses Paket enthält 20 einzeln sortierte PDF-Nachweise. Die Sammeldatei wurde nicht als solche veröffentlicht.
+Dieses Verzeichnis enthält 20 einzeln sortierte PDF-Nachweise. Die Sammeldatei wurde nicht als solche veröffentlicht.
+
+**Veröffentlichungsstatus:** Alle 20 PDF-Dateien wurden am 29.12.2026 in den GitHub-Branch übertragen und sind über die Qualifikationsdetailseiten verlinkt.
 
 ## Enthalten
 - 17 Kurs- und Teilnahmebescheinigungen aus den Seiten 1–17 der Sammel-PDF.

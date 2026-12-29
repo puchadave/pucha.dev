@@ -25,6 +25,10 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
+      - name: Fetch official PUCHA|DEV header logo
+        run: |
+          mkdir -p assets/brand-source
+          curl --fail --silent --show-error --location https://raw.githubusercontent.com/puchadave/assets/main/assets/img/puchadev/logo_schrift.png -o assets/brand-source/pucha-logo-schrift.png
       - name: Prepare shared navigation and SEO metadata
         run: python3 scripts/prepare_site.py
       - name: Optimize official brand banner

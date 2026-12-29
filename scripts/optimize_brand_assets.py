@@ -27,6 +27,7 @@ def main() -> None:
         LOGO_TARGET.parent.mkdir(parents=True, exist_ok=True)
         logo.save(LOGO_TARGET, "WEBP", quality=91, method=6)
     print(f"Generated {LOGO_TARGET.relative_to(ROOT)} ({logo.width}x{logo.height}, {LOGO_TARGET.stat().st_size:,} bytes)")
+    LOGO_SOURCE.unlink()
 
 if __name__ == "__main__":
     main()

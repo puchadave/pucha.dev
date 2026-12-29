@@ -1,35 +1,110 @@
 #!/usr/bin/env python3
-"""Generate lightweight WebP derivatives from official PUCHA|DEV brand artwork."""
+"""Download-derived, responsive WebP versions of official PUCHA|DEV imagery."""
+from __future__ import annotations
+
+import json
 from pathlib import Path
 from PIL import Image, ImageOps
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = ROOT / "assets" / "banner_link_puchadev_v3.jpeg"
-TARGET = ROOT / "assets" / "brand" / "pucha-main-banner.webp"
-LOGO_SOURCE = ROOT / "assets" / "brand-source" / "pucha-logo-schrift.png"
-LOGO_TARGET = ROOT / "assets" / "brand" / "pucha-logo-schrift.webp"
+SOURCE = ROOT / "assets" / "brand-source"
+TARGET = ROOT / "assets" / "brand"
+RESPONSIVE_WIDTHS = (640, 960, 1280, 1920)
+
+def open_rgb(path: Path) -> Image.Image:
+    with Image.open(path) as opened:
+        image = ImageOps.exif_transpose(opened)
+        return image.convert("RGB")
+
+def save_logo() -> dict:
+    source = SOURCE / "pucha-logo-schrift.png"
+    target = TARGET / "pucha-logo-schrift.webp"
+    if not source.is_file():
+        raise FileNotFoundError(f"Official logo_schrift.png missing: {source}")
+    with Image.open(source) as opened:
+        original_size = opened.size
+        image = ImageOps.exif_transpose(opened)
+        has_alpha = "A" in image.getbands() or "transparency" in image.info
+        image = image.convert("RGBA" if has_alpha else "RGB")
+        image.thumbnail((1600, 1600), Image.Resampling.LANCZOS)
+        target.parent.mkdir(parents=True, exist_ok=True)
+        image.save(target, "WEBP", quality=94, method=6, exact=True)
+        info = {
+            "source": "puchadave/assets/assets/img/puchadev/logo_schrift.png",
+            "output": target.relative_to(ROOT).as_posix(),
+            "source_width": original_size[0],
+            "source_height": original_size[1],
+            "width": image.width,
+            "height": image.height,
+            "aspect_ratio": round(image.width / image.height, 4),
+            "bytes": target.stat().st_size,
+            "alpha": has_alpha,
+        }
+    print(
+        f"LOGO: source={info['source_width']}x{info['source_height']}; "
+        f"output={info['width']}x{info['height']} ({info['aspect_ratio']}:1); "
+        f"{info['bytes']:,} bytes; alpha={info['alpha']}"
+    )
+    source.unlink()
+    return info
+
+def save_responsive(source_name: str, stem: str, quality: int = 86) -> list[dict]:
+    source = SOURCE / source_name
+    if not source.is_file():
+        raise FileNotFoundError(f"Official image missing: {source}")
+    image = open_rgb(source)
+    results = []
+    for requested_width in RESPONSIVE_WIDTHS:
+        width = min(requested_width, image.width)
+        if any(item["width"] == width for item in results):
+            continue
+        height = round(image.height * width / image.width)
+        resized = image.resize((width, height), Image.Resampling.LANCZOS) if width != image.width else image.copy()
+        target = TARGET / f"{stem}-{width}.webp"
+        resized.save(target, "WEBP", quality=quality, method=6)
+        results.append({
+            "output": target.relative_to(ROOT).as_posix(),
+            "width": width,
+            "height": height,
+            "bytes": target.stat().st_size,
+        })
+        print(f"IMAGE: {stem} {width}x{height}; {target.stat().st_size:,} bytes")
+    source.unlink()
+    return results
+
+def save_social_preview() -> dict:
+    source = SOURCE / "pucha-main-banner.jpeg"
+    target = TARGET / "pucha-main-banner-og.jpg"
+    image = open_rgb(source)
+    image.thumbnail((1200, 1200), Image.Resampling.LANCZOS)
+    image.save(target, "JPEG", quality=84, optimize=True, progressive=True, subsampling=1)
+    result = {
+        "output": target.relative_to(ROOT).as_posix(),
+        "width": image.width,
+        "height": image.height,
+        "bytes": target.stat().st_size,
+    }
+    print(f"OG IMAGE: {image.width}x{image.height}; {target.stat().st_size:,} bytes")
+    return result
 
 def main() -> None:
-    if not SOURCE.is_file():
-        raise FileNotFoundError(f"Official banner not found: {SOURCE}")
-    TARGET.parent.mkdir(parents=True, exist_ok=True)
-    with Image.open(SOURCE) as image:
-        image = image.convert("RGB")
-        image.thumbnail((1920, 1080), Image.Resampling.LANCZOS)
-        image.save(TARGET, "WEBP", quality=84, method=6)
-    print(f"Generated {TARGET.relative_to(ROOT)}")
-
-    if not LOGO_SOURCE.is_file():
-        raise FileNotFoundError(f"Official PUCHA|DEV logo_schrift.png missing: {LOGO_SOURCE}")
-    with Image.open(LOGO_SOURCE) as opened:
-        logo = ImageOps.exif_transpose(opened)
-        if logo.mode not in ("RGB", "RGBA"):
-            logo = logo.convert("RGBA" if "A" in logo.getbands() or "transparency" in logo.info else "RGB")
-        logo.thumbnail((720, 720), Image.Resampling.LANCZOS)
-        LOGO_TARGET.parent.mkdir(parents=True, exist_ok=True)
-        logo.save(LOGO_TARGET, "WEBP", quality=91, method=6)
-    print(f"Generated {LOGO_TARGET.relative_to(ROOT)} ({logo.width}x{logo.height}, {LOGO_TARGET.stat().st_size:,} bytes)")
-    LOGO_SOURCE.unlink()
+    TARGET.mkdir(parents=True, exist_ok=True)
+    report = {
+        "logo": save_logo(),
+        "homepage_banner": save_responsive("pucha-main-banner.jpeg", "pucha-main-banner", 86),
+        "it_infrastructure": save_responsive("IT-Infra-1.jpeg", "it-infra", 85),
+        "cybersecurity": save_responsive("Cybersec-2.jpeg", "cybersec", 85),
+        "profile_portrait": save_responsive("me.jpeg", "profile-photo", 88),
+        "brand_origin": save_responsive("Von SUSE zu PUCHA_DEV.png", "brand-origin", 88),
+    }
+    report["social_preview"] = save_social_preview()
+    report_path = TARGET / "asset-optimization-report.json"
+    report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"Asset report: {report_path.relative_to(ROOT)}")
+    for item in SOURCE.glob("*"):
+        if item.is_file():
+            raise RuntimeError(f"Unexpected unprocessed asset remains: {item}")
+    SOURCE.rmdir()
 
 if __name__ == "__main__":
     main()

@@ -25,16 +25,21 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
-      - name: Fetch official PUCHA|DEV header logo
+      - name: Fetch official PUCHA|DEV visual assets
         run: |
           mkdir -p assets/brand-source
           curl --fail --silent --show-error --location https://raw.githubusercontent.com/puchadave/assets/main/assets/img/puchadev/logo_schrift.png -o assets/brand-source/pucha-logo-schrift.png
-      - name: Prepare shared navigation and SEO metadata
-        run: python3 scripts/prepare_site.py
-      - name: Optimize official brand banner
+          curl --fail --silent --show-error --location https://raw.githubusercontent.com/puchadave/assets/main/assets/img/puchadev/banner_link_puchadev_v3.jpeg -o assets/brand-source/pucha-main-banner.jpeg
+          curl --fail --silent --show-error --location https://raw.githubusercontent.com/puchadave/assets/main/assets/img/puchadev/IT-Infra-1.jpeg -o assets/brand-source/IT-Infra-1.jpeg
+          curl --fail --silent --show-error --location https://raw.githubusercontent.com/puchadave/assets/main/assets/img/puchadev/Cybersec-2.jpeg -o assets/brand-source/Cybersec-2.jpeg
+          curl --fail --silent --show-error --location https://raw.githubusercontent.com/puchadave/assets/main/assets/img/puchadev/me.jpeg -o assets/brand-source/me.jpeg
+          curl --fail --silent --show-error --location "https://raw.githubusercontent.com/puchadave/assets/main/assets/img/puchadev/Von%20SUSE%20zu%20PUCHA_DEV.png" -o assets/brand-source/Von-SUSE-zu-PUCHA_DEV.png
+      - name: Optimize official brand imagery
         run: |
           python3 -m pip install --disable-pip-version-check Pillow
           python3 scripts/optimize_brand_assets.py
+      - name: Prepare shared navigation and SEO metadata
+        run: python3 scripts/prepare_site.py
       - name: Upload static site
         uses: actions/upload-pages-artifact@v3
         with:

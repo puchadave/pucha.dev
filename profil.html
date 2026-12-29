@@ -54,6 +54,8 @@ h3{font-size:1.08rem;margin:5px 0 8px}.lead{font-size:1.17rem;color:#d4d4da;max-
 .note{padding:18px 20px;background:#17171d;border-left:3px solid var(--red);border-radius:6px;color:#d4d4da}
 footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted)}
 @media(max-width:650px){nav{align-items:flex-start;flex-direction:column}.navlinks{gap:12px}.grid{grid-template-columns:1fr}}
+.profile-intro{display:grid;grid-template-columns:minmax(0,1fr) minmax(190px,280px);gap:clamp(20px,4vw,48px);align-items:start}.profile-photo{margin:30px 0 0;border:1px solid var(--line);background:#111116;border-radius:10px;overflow:hidden}.profile-photo picture,.profile-photo img{display:block;width:100%}.profile-photo img{height:auto;object-fit:contain}.profile-photo figcaption{padding:9px 12px;border-top:1px solid var(--line);font-size:.8rem;color:var(--muted)}.brand-origin-visual{margin:24px 0 0;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#111116}.brand-origin-visual picture,.brand-origin-visual img{display:block;width:100%}.brand-origin-visual img{height:auto;object-fit:contain}
+@media(max-width:650px){.profile-intro{grid-template-columns:1fr}.profile-photo{width:min(280px,100%);margin:18px auto 0}}
 </style>
 </head>
 <body>
@@ -62,10 +64,21 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted)}
 <div class="navlinks"><a href="/">Startseite</a><a href="/it-beratung/">Systemarchitektur</a><a href="/business/">BCM &amp; Notfallvorsorge</a><a href="/osint/">OSINT</a><a href="/nachweise/">Nachweise</a><a href="/hack-journal/">HACK JOURNAL</a></div>
 </nav></div></header>
 <main class="wrap">
+<div class="profile-intro">
+<div class="profile-intro-copy">
 <div class="eyebrow">Profil · Systemarchitektur · Informationssicherheit · Notfallvorsorge</div>
 <h1>David Puchalla</h1>
 <p class="lead"><strong>Systemarchitekt &amp; Experte für Informationssicherheit und Notfallvorsorge (BCM)</strong><br>Strategische Unternehmensberatung · IT-Service-Management · OSINT · Datenschutzgrundlagen</p>
 <p>Mit PUCHA|DEV verbinde ich technische Systemperspektive und strategische Analyse. Ich beschäftige mich damit, wie IT-Systeme aufgebaut, geschützt, dokumentiert und im Störungsfall weiterbetrieben werden können. Im Mittelpunkt stehen nachvollziehbare Architekturentscheidungen, realistische Sicherheitsmaßnahmen und eine belastbare organisatorische Vorbereitung.</p>
+</div>
+<figure class="profile-photo">
+<picture>
+<source type="image/webp" srcset="/assets/brand/profile-photo-640.webp 640w, /assets/brand/profile-photo-960.webp 960w, /assets/brand/profile-photo-1280.webp 1280w, /assets/brand/profile-photo-1920.webp 1920w" sizes="(max-width:650px) 220px, 280px">
+<img src="/assets/brand/profile-photo-960.webp" alt="Porträtfoto von David Puchalla" loading="lazy" decoding="async">
+</picture>
+<figcaption>David Puchalla · PUCHA|DEV</figcaption>
+</figure>
+</div>
 
 <section class="section" id="markengeschichte">
 <div class="eyebrow">Die Entstehung der Marke</div>
@@ -73,6 +86,12 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted)}
 <p>Die Geschichte begann mit meiner ersten SUSE-Linux-Installation. Das Installationsmedium stammte von einer CHIP-Zeitschriften-CD. Während der Einrichtung wurde anhand meines Vor- und Nachnamens der Benutzername <strong>puchadav</strong> angelegt.</p>
 <p>Aus diesem Linux-Benutzernamen entwickelte sich über die Jahre mein persönlicher Nickname und meine digitale Identität. Später entstand daraus die Domain <strong>pucha.dev</strong> und schließlich die heutige Markenbezeichnung <strong>PUCHA|DEV</strong>.</p>
 <div class="card"><h3>Was der Name ausdrückt</h3><p><strong>PUCHA</strong> steht für persönliche Identität und Herkunft. <strong>DEV</strong> steht für Development, Technologie und die kontinuierliche Weiterentwicklung digitaler Systeme. Der senkrechte Strich verbindet beide Bestandteile zu einer eigenständigen Markenidentität.</p><p class="tag">BORN FROM LINUX. EVOLVED THROUGH TECHNOLOGY.</p></div>
+<figure class="brand-origin-visual">
+<picture>
+<source type="image/webp" srcset="/assets/brand/brand-origin-640.webp 640w, /assets/brand/brand-origin-960.webp 960w, /assets/brand/brand-origin-1280.webp 1280w, /assets/brand/brand-origin-1920.webp 1920w" sizes="(max-width:650px) calc(100vw - 36px), min(920px, calc(100vw - 48px))">
+<img src="/assets/brand/brand-origin-1280.webp" alt="Grafische Markengeschichte von SUSE Linux zur Marke PUCHA|DEV" loading="lazy" decoding="async">
+</picture>
+</figure>
 </section>
 
 <section class="section">

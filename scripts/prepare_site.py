@@ -10,7 +10,7 @@ from urllib.parse import quote
 
 ROOT = Path(".")
 BASE = "https://pucha.dev"
-SOCIAL_IMAGE = BASE + "/assets/banner_link_puchadev_v3.jpeg"
+SOCIAL_IMAGE = BASE + "/assets/brand/pucha-main-banner-og.jpg"
 
 # One global navigation is used for every canonical page and every legacy route.
 NAV_ITEMS = [
@@ -27,7 +27,7 @@ NAV_ITEMS = [
 HEADER_TEMPLATE = """<header class="pucha-site-header">
   <div class="pucha-site-header__inner">
     <a class="pucha-site-brand" href="/" aria-label="PUCHA|DEV – Startseite">
-      <img src="/assets/brand/pucha-logo-schrift.webp" width="720" height="720" alt="PUCHA|DEV" fetchpriority="high" decoding="async">
+      <img src="/assets/brand/pucha-logo-schrift.webp" alt="PUCHA|DEV" fetchpriority="high" decoding="async">
     </a>
     <nav class="pucha-site-nav" aria-label="Hauptnavigation">
       {links}
@@ -37,17 +37,17 @@ HEADER_TEMPLATE = """<header class="pucha-site-header">
 
 STYLE = """
 .pucha-site-header{position:sticky;top:0;z-index:1000;width:100%;background:rgba(10,10,13,.97);border-bottom:1px solid rgba(255,27,45,.35);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
-.pucha-site-header__inner{box-sizing:border-box;max-width:1280px;min-height:76px;margin:0 auto;padding:8px 22px;display:flex;align-items:center;gap:clamp(16px,2.2vw,30px)}
-.pucha-site-brand{flex:0 0 64px;width:64px;height:64px;display:flex;align-items:center;justify-content:center;text-decoration:none}
-.pucha-site-brand img{display:block;width:64px;height:64px;max-width:64px;max-height:64px;object-fit:contain}
+.pucha-site-header__inner{box-sizing:border-box;max-width:1280px;min-height:78px;margin:0 auto;padding:8px 22px;display:flex;align-items:center;gap:clamp(16px,2.2vw,30px)}
+.pucha-site-brand{flex:0 1 auto;width:auto;height:auto;min-width:0;max-width:240px;display:flex;align-items:center;justify-content:flex-start;text-decoration:none}
+.pucha-site-brand img{display:block;width:auto;height:58px;max-width:240px;max-height:58px;object-fit:contain;object-position:left center;flex:0 1 auto}
 .pucha-site-nav{display:flex;align-items:center;justify-content:flex-end;gap:clamp(9px,1.35vw,19px);min-width:0;flex:1}
 .pucha-site-nav a{color:#e8e8eb;text-decoration:none;font-size:clamp(.72rem,.82vw,.84rem);font-weight:680;line-height:1.3;white-space:nowrap;padding:10px 0;border-bottom:2px solid transparent;transition:color .15s ease,border-color .15s ease}
 .pucha-site-nav a:hover,.pucha-site-nav a[aria-current=page]{color:#fff;border-bottom-color:#ff1b2d}
 .pucha-site-nav a.pucha-nav-cta{padding:9px 13px;border:1px solid #ff1b2d;border-radius:4px;background:#ff1b2d;color:#fff}
 .pucha-site-nav a.pucha-nav-cta:hover{background:transparent;color:#fff}
 .pucha-site-nav a:focus-visible,.pucha-site-brand:focus-visible{outline:2px solid #ff1b2d;outline-offset:4px;border-radius:2px}
-@media(max-width:1050px){.pucha-site-header__inner{display:block;padding:9px 16px 7px}.pucha-site-brand{display:flex;width:56px;height:56px;margin:0 0 5px}.pucha-site-brand img{width:56px;height:56px}.pucha-site-nav{justify-content:flex-start;overflow-x:auto;overflow-y:hidden;gap:clamp(14px,2.2vw,22px);padding:0 0 5px;scrollbar-width:thin;scrollbar-color:#ff1b2d #202027}.pucha-site-nav a{font-size:.77rem}.pucha-site-nav a.pucha-nav-cta{padding:7px 11px}}
-@media(max-width:520px){.pucha-site-header__inner{padding-left:12px;padding-right:12px}.pucha-site-nav{gap:16px}.pucha-site-nav a{font-size:.74rem}}
+@media(max-width:1050px){.pucha-site-header__inner{display:block;padding:9px 16px 7px}.pucha-site-brand{display:flex;width:auto;height:auto;max-width:210px;margin:0 0 5px}.pucha-site-brand img{height:52px;max-width:210px;max-height:52px}.pucha-site-nav{justify-content:flex-start;overflow-x:auto;overflow-y:hidden;gap:clamp(14px,2.2vw,22px);padding:0 0 5px;scrollbar-width:thin;scrollbar-color:#ff1b2d #202027}.pucha-site-nav a{font-size:.77rem}.pucha-site-nav a.pucha-nav-cta{padding:7px 11px}}
+@media(max-width:520px){.pucha-site-header__inner{padding-left:12px;padding-right:12px}.pucha-site-brand{max-width:185px}.pucha-site-brand img{height:46px;max-width:185px;max-height:46px}.pucha-site-nav{gap:16px}.pucha-site-nav a{font-size:.74rem}}
 @media(prefers-reduced-motion:reduce){.pucha-site-nav a{transition:none}}
 """
 

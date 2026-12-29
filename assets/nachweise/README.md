@@ -39,7 +39,7 @@ Zu jedem Datensatz existiert eine eigene redaktionelle Detailseite unter `/nachw
 
 ## Originaldateien und Datenschutz
 
-**Status: Öffentliche PDF-Kopien vorbereitet, Der Upload ist abgeschlossen; alle 20 PDF-Dateien wurden im Branch verifiziert.** Das Manifest führt bis zur bestätigten Übertragung `uploaded=true ist für alle 20 veröffentlichten PDF-Dateien gesetzt. Die Originaldateien müssen vor einem Upload einzeln geprüft werden. Unbereinigte Sammel-PDFs werden nicht veröffentlicht.
+**Status: veröffentlicht.** Alle 20 datensparsam aufbereiteten PDF-Dokumentkopien sind im Repository abgelegt, in `manifest.json` mit `uploaded: true` markiert und über die jeweiligen Qualifikationsseiten verlinkt. Die Originaldateien bleiben unverändert in der privaten Quelle; unbereinigte Sammel-PDFs und Arbeitszeugnisse Dritter werden nicht veröffentlicht.
 
 ## IBM SkillsBuild / Credly
 

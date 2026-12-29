@@ -23,10 +23,22 @@ def save_logo() -> dict:
         raise FileNotFoundError(f"Official logo_schrift.png missing: {source}")
     with Image.open(source) as opened:
         original_size = opened.size
-        image = ImageOps.exif_transpose(opened)
-        has_alpha = "A" in image.getbands() or "transparency" in image.info
-        image = image.convert("RGBA" if has_alpha else "RGB")
-        image.thumbnail((1600, 1600), Image.Resampling.LANCZOS)
+        image = ImageOps.exif_transpose(opened).convert("RGBA")
+        alpha = image.getchannel("A")
+        visible = alpha.point(lambda value: 255 if value > 8 else 0).getbbox()
+        source_bounds = visible
+        if visible:
+            left, top, right, bottom = visible
+            pad_x = max(18, round((right - left) * 0.035))
+            pad_y = max(18, round((bottom - top) * 0.08))
+            crop = (
+                max(0, left - pad_x),
+                max(0, top - pad_y),
+                min(image.width, right + pad_x),
+                min(image.height, bottom + pad_y),
+            )
+            image = image.crop(crop)
+        image.thumbnail((1600, 1000), Image.Resampling.LANCZOS)
         target.parent.mkdir(parents=True, exist_ok=True)
         image.save(target, "WEBP", quality=94, method=6, exact=True)
         info = {
@@ -34,11 +46,12 @@ def save_logo() -> dict:
             "output": target.relative_to(ROOT).as_posix(),
             "source_width": original_size[0],
             "source_height": original_size[1],
+            "visible_alpha_bounds": source_bounds,
             "width": image.width,
             "height": image.height,
             "aspect_ratio": round(image.width / image.height, 4),
             "bytes": target.stat().st_size,
-            "alpha": has_alpha,
+            "alpha": True,
         }
     print(
         f"LOGO: source={info['source_width']}x{info['source_height']}; "

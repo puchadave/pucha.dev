@@ -32,6 +32,10 @@ Das öffentliche Portfolio listet 17 aus dem zugänglichen PDF-Text identifizier
 
 Die SkillFront-Nachweise sind über die jeweiligen Badge-Ziele verlinkt. Die Original-PDF-Dateien dieser Zertifikate sind in diesem Repository noch nicht gespeichert. Das Manifest kennzeichnet deshalb `uploaded=false`.
 
+## IBM SkillsBuild / Credly
+
+Öffentlich sichtbare, IBM-ausgestellte Credly-Badges werden im Ordner `credly/` als strukturierte Metadaten geführt. Die Übersicht wird über GitHub Actions wöchentlich aus dem öffentlichen Credly-Earner-Profil `puchadev` synchronisiert. Die Synchronisierung ist issuer-gefiltert und übernimmt nur öffentlich gelistete Einträge, deren Aussteller eindeutig IBM nennt. Die individuelle Badge-Prüfung bleibt bei Credly.
+
 ## Datenschutz / DSGVO-bezogene Kursinhalte
 
 Die zugänglichen Teilnahmebescheinigungen dokumentieren Inhalte zu Datenschutz und Privatsphäre, unter anderem:

@@ -34,7 +34,7 @@ Die SkillFront-Nachweise sind über die jeweiligen Badge-Ziele verlinkt. Die Ori
 
 ## IBM SkillsBuild / Credly
 
-Öffentlich sichtbare, IBM-ausgestellte Credly-Badges werden im Ordner `credly/` als strukturierte Metadaten geführt. Die Übersicht wird über GitHub Actions wöchentlich aus dem öffentlichen Credly-Earner-Profil `puchadev` synchronisiert. Die Synchronisierung ist issuer-gefiltert und übernimmt nur öffentlich gelistete Einträge, deren Aussteller eindeutig IBM nennt. Die individuelle Badge-Prüfung bleibt bei Credly.
+Öffentlich sichtbare, IBM-ausgestellte Credly-Badges werden im Ordner `credly/` als strukturierte Metadaten geführt. Die Übersicht ist für die wöchentliche Synchronisierung über GitHub Actions vorbereitet. Der Job wird nach Merge des Pull Requests auf `main` aktiviert und liest den öffentlich zugänglichen Credly-Earner-JSON-Endpunkt `puchadev`. Die Synchronisierung ist issuer-gefiltert und übernimmt nur öffentlich gelistete Einträge, deren Aussteller eindeutig IBM nennt. Der JSON-Endpunkt ist ein nicht offiziell dokumentierter öffentlicher Credly-Feed, keine offizielle Issuer-API. Die individuelle Badge-Prüfung bleibt bei Credly.
 
 ## Datenschutz / DSGVO-bezogene Kursinhalte
 

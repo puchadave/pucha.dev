@@ -3,6 +3,189 @@
   "updated_at": "2026-12-29",
   "status": "awaiting_original_files",
   "published_originals": 0,
-  "note": "The original qualification PDFs have not yet been added to this repository. No reconstructed or altered files are presented as originals.",
-  "items": []
+  "source_note": "Katalog aus einer in der ChatGPT-Dateibibliothek lesbaren PDF-Fassung erstellt. Die lokale Quelle /home/puchadav/Dokumente/Uni2 war nicht in der Bearbeitungsumgebung eingebunden.",
+  "records_note": "Die folgenden Katalogeinträge sind redaktionell ausgelesene Dokumentdaten, keine Originaldateien. uploaded=false bedeutet: Original-PDF noch nicht in GitHub gespeichert.",
+  "categories": [
+    {
+      "id": "informationssicherheit",
+      "label": "Informationssicherheit & Cybersecurity",
+      "path": "assets/nachweise/informationssicherheit/"
+    },
+    {
+      "id": "osint-recherche",
+      "label": "OSINT & Recherche",
+      "path": "assets/nachweise/osint-recherche/"
+    },
+    {
+      "id": "marketing-kommunikation",
+      "label": "Marketing & Kommunikation",
+      "path": "assets/nachweise/marketing-kommunikation/"
+    },
+    {
+      "id": "unternehmenspraxis",
+      "label": "Unternehmenspraxis",
+      "path": "assets/nachweise/unternehmenspraxis/"
+    },
+    {
+      "id": "technologien",
+      "label": "Technologien",
+      "path": "assets/nachweise/technologien/"
+    }
+  ],
+  "records": [
+    {
+      "id": "marketing-001",
+      "category": "marketing-kommunikation",
+      "title": "Social Media Management (Online-Kurs)",
+      "date": "2025-10-07",
+      "date_label": "Abschlussdatum",
+      "workload_hours": 60,
+      "uploaded": false
+    },
+    {
+      "id": "osint-001",
+      "category": "osint-recherche",
+      "title": "Open-source Intelligence",
+      "issuer": "Basel Institute on Governance",
+      "date": "2025-10-27",
+      "date_label": "Ausstellungsdatum",
+      "uploaded": false
+    },
+    {
+      "id": "osint-002",
+      "category": "osint-recherche",
+      "title": "Data Cleaning and Harvesting",
+      "issuer": "International Centre for Asset Recovery / Basel Institute on Governance",
+      "date": "2026-06-12",
+      "date_label": "Ausstellungsdatum",
+      "uploaded": false
+    },
+    {
+      "id": "marketing-002",
+      "category": "marketing-kommunikation",
+      "title": "Suchmaschinenmarketing",
+      "issuer": "FutureLearnLab",
+      "date": "2025-08-18",
+      "date_label": "Abschlussdatum",
+      "workload_hours": 150,
+      "uploaded": false
+    },
+    {
+      "id": "security-001",
+      "category": "informationssicherheit",
+      "title": "Digitaler Selbstschutz 3: Souveräner Umgang mit Daten und Geräten",
+      "issuer": "FutureLearnLab",
+      "date": "2026-03-01",
+      "date_label": "Abschlussdatum",
+      "workload_hours": 40,
+      "uploaded": false,
+      "status_note": "Im Dokument steht, dass Blockchain-Registrierung und Signierung noch ausstehen."
+    },
+    {
+      "id": "security-002",
+      "category": "informationssicherheit",
+      "title": "Digitaler Selbstschutz 1: Souveräner Umgang mit Zugangsdaten",
+      "issuer": "FutureLearnLab",
+      "date": "2025-09-01",
+      "date_label": "Abschlussdatum",
+      "workload_hours": 20,
+      "uploaded": false
+    },
+    {
+      "id": "security-003",
+      "category": "informationssicherheit",
+      "title": "Digitaler Selbstschutz 2: Souveränes Bewegen im Netz",
+      "issuer": "FutureLearnLab",
+      "date": "2025-08-28",
+      "date_label": "Abschlussdatum",
+      "workload_hours": 50,
+      "uploaded": false
+    },
+    {
+      "id": "marketing-003",
+      "category": "marketing-kommunikation",
+      "title": "Persuasive Design",
+      "issuer": "FutureLearnLab",
+      "date": "2025-08-16",
+      "date_label": "Abschlussdatum",
+      "workload_hours": 30,
+      "uploaded": false
+    },
+    {
+      "id": "technology-001",
+      "category": "technologien",
+      "title": "Digitale Zertifikate",
+      "issuer": "FutureLearnLab",
+      "date": "2025-08-16",
+      "date_label": "Teilnahmedatum",
+      "uploaded": false
+    },
+    {
+      "id": "marketing-004",
+      "category": "marketing-kommunikation",
+      "title": "Medien & Kommunikation",
+      "issuer": "FutureLearnLab",
+      "date": "2024-10-22",
+      "date_label": "Abschlussdatum",
+      "workload_hours": 30,
+      "uploaded": false
+    },
+    {
+      "id": "marketing-005",
+      "category": "marketing-kommunikation",
+      "title": "Social Media & Tools",
+      "issuer": "FutureLearnLab",
+      "date": "2023-12-26",
+      "date_label": "Abschlussdatum",
+      "workload_hours": 30,
+      "uploaded": false
+    },
+    {
+      "id": "business-001",
+      "category": "unternehmenspraxis",
+      "title": "Recht im Vertrieb 2",
+      "issuer": "FutureLearnLab",
+      "date": "2023-12-21",
+      "date_label": "Abschlussdatum",
+      "workload_hours": 30,
+      "uploaded": false
+    },
+    {
+      "id": "business-002",
+      "category": "unternehmenspraxis",
+      "title": "Recht im Vertrieb 1",
+      "issuer": "FutureLearnLab",
+      "date": "2023-12-11",
+      "date_label": "Abschlussdatum",
+      "workload_hours": 30,
+      "uploaded": false
+    },
+    {
+      "id": "technology-002",
+      "category": "technologien",
+      "title": "Neue Realitäten: Einführung in Augmented und Virtual Reality",
+      "issuer": "OPEN vhb",
+      "date": "2026-06-16",
+      "date_label": "Download der Bescheinigung",
+      "uploaded": false
+    },
+    {
+      "id": "osint-003",
+      "category": "osint-recherche",
+      "title": "OSINT für Einsteiger: Fake News und Desinformation erkennen und analysieren",
+      "issuer": "OPEN vhb",
+      "date": "2025-10-01",
+      "date_label": "Download der Bescheinigung",
+      "uploaded": false
+    },
+    {
+      "id": "osint-004",
+      "category": "osint-recherche",
+      "title": "Cyber-Kriminalität und digitale Strafverfolgung",
+      "issuer": "OPEN vhb",
+      "date": "2024-08-17",
+      "date_label": "Download der Bescheinigung",
+      "uploaded": false
+    }
+  ]
 }
